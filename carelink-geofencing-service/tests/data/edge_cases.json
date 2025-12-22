@@ -1,0 +1,81 @@
+[
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5674,
+    "longitude": 126.978,
+    "accuracy": 50,
+    "expectedExited": false,
+    "description": "경계 근처, 낮은 정확도 (50m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5672,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "경계 근처 (약 105m, 버퍼 고려)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.57,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "매우 먼 거리 (약 500m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5675,
+    "longitude": 126.978,
+    "accuracy": 5,
+    "expectedExited": true,
+    "description": "높은 정확도 (5m), 경계 밖"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5674,
+    "longitude": 126.978,
+    "accuracy": 25,
+    "expectedExited": false,
+    "description": "중간 정확도 (25m), 경계 근처"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.978,
+    "expectedExited": false,
+    "description": "정확도 누락 (기본값 사용)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5671,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "경계선 정확히 (약 110m, 버퍼+정확도 고려)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.567,
+    "longitude": 126.978,
+    "accuracy": 100,
+    "expectedExited": false,
+    "description": "매우 낮은 정확도 (100m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5676,
+    "longitude": 126.978,
+    "accuracy": 50,
+    "expectedExited": false,
+    "description": "경계 밖이지만 낮은 정확도로 내부 판단 가능"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.978,
+    "accuracy": 0,
+    "expectedExited": false,
+    "description": "정확도 0 (완벽한 위치)"
+  }
+]

@@ -1,0 +1,3526 @@
+{
+  "test_info": {
+    "device_id": "RF7Y9B6RCFXAMB",
+    "duration": 600,
+    "interval": 5,
+    "api_url": "http://localhost:3000/api/location/receive",
+    "test_time": "2025-11-18T14:38:14.632781"
+  },
+  "analysis": {
+    "total_attempts": 113,
+    "success_count": 113,
+    "failure_count": 0,
+    "success_rate": 100.0,
+    "average_accuracy": 15.08,
+    "min_accuracy": 10.06,
+    "max_accuracy": 19.96,
+    "average_speed": 2.25,
+    "average_interval": 5.32,
+    "errors": {}
+  },
+  "location_logs": [
+    {
+      "timestamp": "2025-11-18T14:28:13.771081Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "627e84e2-8bbb-4a51-8d61-dfe7620e4a5f",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5665,
+          "longitude": 126.978,
+          "accuracy": 13.771081686019897,
+          "timestamp": "2025-11-18T14:28:13.771081Z",
+          "speed": 1.5,
+          "heading": 90.0
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "627e84e2-8bbb-4a51-8d61-dfe7620e4a5f",
+          "timestamp": "2025-11-18T14:28:13.771Z",
+          "latitude": 37.5665,
+          "longitude": 126.978,
+          "accuracy": 13.7710816860199,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:19.086458Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "48ff9170-4c93-47a3-bf62-322bc925fc06",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56657182941243,
+          "longitude": 126.97809061975926,
+          "accuracy": 19.086458206176758,
+          "timestamp": "2025-11-18T14:28:19.086458Z",
+          "speed": 2.2590829372666805,
+          "heading": 90.53153765201569
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "48ff9170-4c93-47a3-bf62-322bc925fc06",
+          "timestamp": "2025-11-18T14:28:19.086Z",
+          "latitude": 37.5665718294124,
+          "longitude": 126.978090619759,
+          "accuracy": 19.0864582061768,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:24.373869Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "c24e0885-a1bc-42cd-bf0f-f666457f0662",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56664328091531,
+          "longitude": 126.97818076274903,
+          "accuracy": 14.3738694190979,
+          "timestamp": "2025-11-18T14:28:24.373869Z",
+          "speed": 2.2471963491187976,
+          "heading": 91.0602787733078
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "c24e0885-a1bc-42cd-bf0f-f666457f0662",
+          "timestamp": "2025-11-18T14:28:24.373Z",
+          "latitude": 37.5666432809153,
+          "longitude": 126.978180762749,
+          "accuracy": 14.3738694190979,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:29.653785Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "4cae3de9-5390-4117-946a-4e4da46fa168",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.566714631125734,
+          "longitude": 126.97827077794855,
+          "accuracy": 19.65378499031067,
+          "timestamp": "2025-11-18T14:28:29.653785Z",
+          "speed": 2.2440095596628042,
+          "heading": 91.58827033042908
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "4cae3de9-5390-4117-946a-4e4da46fa168",
+          "timestamp": "2025-11-18T14:28:29.653Z",
+          "latitude": 37.5667146311257,
+          "longitude": 126.978270777949,
+          "accuracy": 19.6537849903107,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:34.947666Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "56a88528-c35c-4bcb-827a-6ad05bc7876a",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56678617006701,
+          "longitude": 126.97836103125034,
+          "accuracy": 14.947666645050049,
+          "timestamp": "2025-11-18T14:28:34.947666Z",
+          "speed": 2.2499441865702408,
+          "heading": 92.11765849590302
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "56a88528-c35c-4bcb-827a-6ad05bc7876a",
+          "timestamp": "2025-11-18T14:28:34.947Z",
+          "latitude": 37.566786170067,
+          "longitude": 126.97836103125,
+          "accuracy": 14.94766664505,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:40.234165Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "bf0c39ee-5046-43de-a887-f5e0185e58d2",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56685760923656,
+          "longitude": 126.97845115868041,
+          "accuracy": 10.23416519165039,
+          "timestamp": "2025-11-18T14:28:40.234165Z",
+          "speed": 2.2468052251691675,
+          "heading": 92.64630835056305
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "bf0c39ee-5046-43de-a887-f5e0185e58d2",
+          "timestamp": "2025-11-18T14:28:40.234Z",
+          "latitude": 37.5668576092366,
+          "longitude": 126.97845115868,
+          "accuracy": 10.2341651916504,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:46.158896Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "078758e4-c9d4-49d9-9243-6d14714fb736",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56693767317888,
+          "longitude": 126.97855216709651,
+          "accuracy": 16.158896923065186,
+          "timestamp": "2025-11-18T14:28:46.158896Z",
+          "speed": 2.518058281408579,
+          "heading": 93.23878152370453
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "078758e4-c9d4-49d9-9243-6d14714fb736",
+          "timestamp": "2025-11-18T14:28:46.158Z",
+          "latitude": 37.5669376731789,
+          "longitude": 126.978552167097,
+          "accuracy": 16.1588969230652,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:51.452994Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "3e96c432-3cf8-4243-9b78-be735a53c3bd",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5670092150424,
+          "longitude": 126.97864242408498,
+          "accuracy": 11.45299482345581,
+          "timestamp": "2025-11-18T14:28:51.452994Z",
+          "speed": 2.250032724013249,
+          "heading": 93.76819131374359
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "3e96c432-3cf8-4243-9b78-be735a53c3bd",
+          "timestamp": "2025-11-18T14:28:51.452Z",
+          "latitude": 37.5670092150424,
+          "longitude": 126.978642424085,
+          "accuracy": 11.4529948234558,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:28:56.746207Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "baa9f578-6293-4800-87b5-49f95ca8cf6a",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.567080744946324,
+          "longitude": 126.97873266598526,
+          "accuracy": 16.74620771408081,
+          "timestamp": "2025-11-18T14:28:56.746207Z",
+          "speed": 2.2496555078163976,
+          "heading": 94.2975126028061
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "baa9f578-6293-4800-87b5-49f95ca8cf6a",
+          "timestamp": "2025-11-18T14:28:56.746Z",
+          "latitude": 37.5670807449463,
+          "longitude": 126.978732665985,
+          "accuracy": 16.7462077140808,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:02.028894Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "10b61333-330b-4443-a068-ce3d595e0c86",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56715213260457,
+          "longitude": 126.97882272842885,
+          "accuracy": 12.028894424438477,
+          "timestamp": "2025-11-18T14:29:02.028894Z",
+          "speed": 2.2451807249018954,
+          "heading": 94.82578127384186
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "10b61333-330b-4443-a068-ce3d595e0c86",
+          "timestamp": "2025-11-18T14:29:02.028Z",
+          "latitude": 37.5671521326046,
+          "longitude": 126.978822728429,
+          "accuracy": 12.0288944244385,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:07.306792Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "c2872739-d72a-4354-bf95-ba87c5fe6ee6",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.567223455554725,
+          "longitude": 126.97891270923691,
+          "accuracy": 17.306792736053467,
+          "timestamp": "2025-11-18T14:29:07.306792Z",
+          "speed": 2.243144545335915,
+          "heading": 95.35357110500335
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "c2872739-d72a-4354-bf95-ba87c5fe6ee6",
+          "timestamp": "2025-11-18T14:29:07.306Z",
+          "latitude": 37.5672234555547,
+          "longitude": 126.978912709237,
+          "accuracy": 17.3067927360535,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:12.571918Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "d52e9edd-2b47-453a-a578-9ce19bcc6474",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.567294605902724,
+          "longitude": 126.97900247229063,
+          "accuracy": 12.571918487548828,
+          "timestamp": "2025-11-18T14:29:12.571918Z",
+          "speed": 2.2377150461957727,
+          "heading": 95.8800836801529
+        },
+        "batteryLevel": 100,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "d52e9edd-2b47-453a-a578-9ce19bcc6474",
+          "timestamp": "2025-11-18T14:29:12.571Z",
+          "latitude": 37.5672946059027,
+          "longitude": 126.979002472291,
+          "accuracy": 12.5719184875488,
+          "batteryLevel": 100
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:17.842245Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "be68a957-cb04-4bfd-9d3c-39a4df379eea",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56736582653909,
+          "longitude": 126.97909232401994,
+          "accuracy": 17.84224557876587,
+          "timestamp": "2025-11-18T14:29:17.842245Z",
+          "speed": 2.239924581303103,
+          "heading": 96.40711638927459
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "be68a957-cb04-4bfd-9d3c-39a4df379eea",
+          "timestamp": "2025-11-18T14:29:17.842Z",
+          "latitude": 37.5673658265391,
+          "longitude": 126.97909232402,
+          "accuracy": 17.8422455787659,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:23.121961Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "11396372-4038-4313-ade1-b84f003b087c",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56743717404958,
+          "longitude": 126.97918233581325,
+          "accuracy": 13.12196135520935,
+          "timestamp": "2025-11-18T14:29:23.121961Z",
+          "speed": 2.243913762420178,
+          "heading": 96.93508796691894
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "11396372-4038-4313-ade1-b84f003b087c",
+          "timestamp": "2025-11-18T14:29:23.121Z",
+          "latitude": 37.5674371740496,
+          "longitude": 126.979182335813,
+          "accuracy": 13.1219613552094,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:28.400861Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "20b0ceef-56bc-42dc-8758-46e0f45451b8",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56750851053483,
+          "longitude": 126.97927233369714,
+          "accuracy": 18.400861263275146,
+          "timestamp": "2025-11-18T14:29:28.400861Z",
+          "speed": 2.2435659385983087,
+          "heading": 97.46297795772553
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "20b0ceef-56bc-42dc-8758-46e0f45451b8",
+          "timestamp": "2025-11-18T14:29:28.400Z",
+          "latitude": 37.5675085105348,
+          "longitude": 126.979272333697,
+          "accuracy": 18.4008612632751,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:33.656473Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "91849898-6fd6-4389-84ec-40f3b7197414",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.567579532323656,
+          "longitude": 126.97936193456103,
+          "accuracy": 13.656473636627197,
+          "timestamp": "2025-11-18T14:29:33.656473Z",
+          "speed": 2.233667521391042,
+          "heading": 97.98853919506072
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "91849898-6fd6-4389-84ec-40f3b7197414",
+          "timestamp": "2025-11-18T14:29:33.656Z",
+          "latitude": 37.5675795323237,
+          "longitude": 126.979361934561,
+          "accuracy": 13.6564736366272,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:38.925433Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "43c22264-1447-494a-8b7c-7784e48390cb",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5676507344858,
+          "longitude": 126.97945176298332,
+          "accuracy": 18.92543363571167,
+          "timestamp": "2025-11-18T14:29:38.925433Z",
+          "speed": 2.2393392751003454,
+          "heading": 98.51543519496917
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "43c22264-1447-494a-8b7c-7784e48390cb",
+          "timestamp": "2025-11-18T14:29:38.925Z",
+          "latitude": 37.5676507344858,
+          "longitude": 126.979451762983,
+          "accuracy": 18.9254336357117,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:44.191215Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "ffeceea9-b2f7-4a81-a566-5f41de89c921",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56772189369717,
+          "longitude": 126.97954153721903,
+          "accuracy": 14.19121527671814,
+          "timestamp": "2025-11-18T14:29:44.191215Z",
+          "speed": 2.237987384753692,
+          "heading": 99.04201335906983
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "ffeceea9-b2f7-4a81-a566-5f41de89c921",
+          "timestamp": "2025-11-18T14:29:44.191Z",
+          "latitude": 37.5677218936972,
+          "longitude": 126.979541537219,
+          "accuracy": 14.1912152767181,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:49.501083Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "8bc0093a-208a-4ad9-bbde-2c1892e517c7",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5677936486779,
+          "longitude": 126.97963206307551,
+          "accuracy": 19.501083850860596,
+          "timestamp": "2025-11-18T14:29:49.501083Z",
+          "speed": 2.256723502116104,
+          "heading": 99.57300021648408
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "8bc0093a-208a-4ad9-bbde-2c1892e517c7",
+          "timestamp": "2025-11-18T14:29:49.501Z",
+          "latitude": 37.5677936486779,
+          "longitude": 126.979632063076,
+          "accuracy": 19.5010838508606,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:29:54.757716Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "0c68e24c-c48b-4a82-816b-e774e090f3e7",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.567864684253124,
+          "longitude": 126.97972168133226,
+          "accuracy": 14.757716417312622,
+          "timestamp": "2025-11-18T14:29:54.757716Z",
+          "speed": 2.2340968334602493,
+          "heading": 100.09866347312928
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "0c68e24c-c48b-4a82-816b-e774e090f3e7",
+          "timestamp": "2025-11-18T14:29:54.757Z",
+          "latitude": 37.5678646842531,
+          "longitude": 126.979721681332,
+          "accuracy": 14.7577164173126,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:00.062063Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "5dc37fea-b861-4be5-8bff-d638ca5c39f7",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56793636462173,
+          "longitude": 126.9798121130583,
+          "accuracy": 10.062063694000244,
+          "timestamp": "2025-11-18T14:30:00.062063Z",
+          "speed": 2.2543747594923307,
+          "heading": 100.62909820079804
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "5dc37fea-b861-4be5-8bff-d638ca5c39f7",
+          "timestamp": "2025-11-18T14:30:00.062Z",
+          "latitude": 37.5679363646217,
+          "longitude": 126.979812113058,
+          "accuracy": 10.0620636940002,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:05.343168Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "66ddb321-fcbe-4446-89d1-e0fc4716cba7",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.568007730896404,
+          "longitude": 126.97990214852445,
+          "accuracy": 15.343168020248413,
+          "timestamp": "2025-11-18T14:30:05.343168Z",
+          "speed": 2.244495309251417,
+          "heading": 101.15720863342285
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "66ddb321-fcbe-4446-89d1-e0fc4716cba7",
+          "timestamp": "2025-11-18T14:30:05.343Z",
+          "latitude": 37.5680077308964,
+          "longitude": 126.979902148524,
+          "accuracy": 15.3431680202484,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:10.780149Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "8fe1e51a-adc0-4579-b7b5-29249316f777",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56808120361212,
+          "longitude": 126.97999484146993,
+          "accuracy": 10.780148983001709,
+          "timestamp": "2025-11-18T14:30:10.780149Z",
+          "speed": 2.3107425227004907,
+          "heading": 101.70090672969818
+        },
+        "batteryLevel": 99,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "8fe1e51a-adc0-4579-b7b5-29249316f777",
+          "timestamp": "2025-11-18T14:30:10.780Z",
+          "latitude": 37.5680812036121,
+          "longitude": 126.97999484147,
+          "accuracy": 10.7801489830017,
+          "batteryLevel": 99
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:16.051171Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "c748d761-b629-446e-83fd-0e3b9a0b4b8b",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56815243364347,
+          "longitude": 126.98008470505192,
+          "accuracy": 16.05117130279541,
+          "timestamp": "2025-11-18T14:30:16.051171Z",
+          "speed": 2.240208229854049,
+          "heading": 102.22800896167755
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "c748d761-b629-446e-83fd-0e3b9a0b4b8b",
+          "timestamp": "2025-11-18T14:30:16.051Z",
+          "latitude": 37.5681524336435,
+          "longitude": 126.980084705052,
+          "accuracy": 16.0511713027954,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:21.304305Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "fbe6e238-38f3-481f-b489-88d9e65cc391",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5682234219506,
+          "longitude": 126.9801742636754,
+          "accuracy": 11.304306030273438,
+          "timestamp": "2025-11-18T14:30:21.304305Z",
+          "speed": 2.232604856817408,
+          "heading": 102.75332243442536
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "fbe6e238-38f3-481f-b489-88d9e65cc391",
+          "timestamp": "2025-11-18T14:30:21.304Z",
+          "latitude": 37.5682234219506,
+          "longitude": 126.980174263675,
+          "accuracy": 11.3043060302734,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:26.598395Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "bb6b9af5-b1ba-4796-95fd-3287b2b2972e",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5682949636949,
+          "longitude": 126.98026452051347,
+          "accuracy": 16.598395109176636,
+          "timestamp": "2025-11-18T14:30:26.598395Z",
+          "speed": 2.250009555749487,
+          "heading": 103.28273134231567
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "bb6b9af5-b1ba-4796-95fd-3287b2b2972e",
+          "timestamp": "2025-11-18T14:30:26.598Z",
+          "latitude": 37.5682949636949,
+          "longitude": 126.980264520513,
+          "accuracy": 16.5983951091766,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:32.076259Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "925193b1-ef12-422e-85f0-26951fc221d0",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5683689888909,
+          "longitude": 126.98035791046632,
+          "accuracy": 12.07625961303711,
+          "timestamp": "2025-11-18T14:30:32.076259Z",
+          "speed": 2.3281137274404005,
+          "heading": 103.83051779270173
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "925193b1-ef12-422e-85f0-26951fc221d0",
+          "timestamp": "2025-11-18T14:30:32.076Z",
+          "latitude": 37.5683689888909,
+          "longitude": 126.980357910466,
+          "accuracy": 12.0762596130371,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:37.317810Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "cc89e885-0600-457a-9478-7517e78af0b4",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56843982066335,
+          "longitude": 126.98044727160615,
+          "accuracy": 17.317810773849487,
+          "timestamp": "2025-11-18T14:30:37.317810Z",
+          "speed": 2.2276785543687505,
+          "heading": 104.35467290878296
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "cc89e885-0600-457a-9478-7517e78af0b4",
+          "timestamp": "2025-11-18T14:30:37.317Z",
+          "latitude": 37.5684398206634,
+          "longitude": 126.980447271606,
+          "accuracy": 17.3178107738495,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:42.633568Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "9d38c7c7-3b4c-40c1-9b31-609794b70d86",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.568511655224334,
+          "longitude": 126.98053789786081,
+          "accuracy": 12.633568286895752,
+          "timestamp": "2025-11-18T14:30:42.633568Z",
+          "speed": 2.2592154451252595,
+          "heading": 104.88624866008759
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "9d38c7c7-3b4c-40c1-9b31-609794b70d86",
+          "timestamp": "2025-11-18T14:30:42.633Z",
+          "latitude": 37.5685116552243,
+          "longitude": 126.980537897861,
+          "accuracy": 12.6335682868958,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:47.938543Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "bae83cbc-2acb-4df6-919e-38fd43a40843",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56858334407613,
+          "longitude": 126.98062834028923,
+          "accuracy": 17.93854331970215,
+          "timestamp": "2025-11-18T14:30:47.938543Z",
+          "speed": 2.2546317677161922,
+          "heading": 105.41674616336823
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "bae83cbc-2acb-4df6-919e-38fd43a40843",
+          "timestamp": "2025-11-18T14:30:47.938Z",
+          "latitude": 37.5685833440761,
+          "longitude": 126.980628340289,
+          "accuracy": 17.9385433197021,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:53.189920Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "29a7ff01-8b59-4a65-8204-ac94d585fc98",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56865430862839,
+          "longitude": 126.98071786894364,
+          "accuracy": 13.18992018699646,
+          "timestamp": "2025-11-18T14:30:53.189920Z",
+          "speed": 2.231851303182126,
+          "heading": 105.94188385009765
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "29a7ff01-8b59-4a65-8204-ac94d585fc98",
+          "timestamp": "2025-11-18T14:30:53.189Z",
+          "latitude": 37.5686543086284,
+          "longitude": 126.980717868944,
+          "accuracy": 13.1899201869965,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:30:58.469955Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "a59ff157-67a4-4629-9a2d-78ab9c46e677",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56872566044975,
+          "longitude": 126.98080788617551,
+          "accuracy": 18.46995496749878,
+          "timestamp": "2025-11-18T14:30:58.469955Z",
+          "speed": 2.244029932196133,
+          "heading": 106.46988732814789
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "a59ff157-67a4-4629-9a2d-78ab9c46e677",
+          "timestamp": "2025-11-18T14:30:58.469Z",
+          "latitude": 37.5687256604498,
+          "longitude": 126.980807886176,
+          "accuracy": 18.4699549674988,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:03.731413Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "f4375040-355b-4965-94b6-bdbceb4218c6",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.568796761248564,
+          "longitude": 126.98089758671814,
+          "accuracy": 13.731414079666138,
+          "timestamp": "2025-11-18T14:31:03.731413Z",
+          "speed": 2.236134150988119,
+          "heading": 106.99603323936462
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "f4375040-355b-4965-94b6-bdbceb4218c6",
+          "timestamp": "2025-11-18T14:31:03.731Z",
+          "latitude": 37.5687967612486,
+          "longitude": 126.980897586718,
+          "accuracy": 13.7314140796661,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:09.043755Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "8f46ed0f-4f05-4606-a4ab-42dca86eb17e",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.568868549640115,
+          "longitude": 126.9809881547256,
+          "accuracy": 19.043755054473877,
+          "timestamp": "2025-11-18T14:31:09.043755Z",
+          "speed": 2.2577579953786935,
+          "heading": 107.5272673368454
+        },
+        "batteryLevel": 98,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "8f46ed0f-4f05-4606-a4ab-42dca86eb17e",
+          "timestamp": "2025-11-18T14:31:09.043Z",
+          "latitude": 37.5688685496401,
+          "longitude": 126.980988154726,
+          "accuracy": 19.0437550544739,
+          "batteryLevel": 98
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:14.432943Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "55c15845-fa6a-4e97-bcac-9b51427159b0",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56894137650567,
+          "longitude": 126.98108003286858,
+          "accuracy": 14.432943105697632,
+          "timestamp": "2025-11-18T14:31:14.432943Z",
+          "speed": 2.2904170805568524,
+          "heading": 108.06618614196778
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "55c15845-fa6a-4e97-bcac-9b51427159b0",
+          "timestamp": "2025-11-18T14:31:14.432Z",
+          "latitude": 37.5689413765057,
+          "longitude": 126.981080032869,
+          "accuracy": 14.4329431056976,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:19.729166Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "c7e5b88c-5dd3-4ba5-8544-95b65a708a98",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.569012947088964,
+          "longitude": 126.98117032608981,
+          "accuracy": 19.729166269302368,
+          "timestamp": "2025-11-18T14:31:19.729166Z",
+          "speed": 2.250905702620787,
+          "heading": 108.59580845832825
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "c7e5b88c-5dd3-4ba5-8544-95b65a708a98",
+          "timestamp": "2025-11-18T14:31:19.729Z",
+          "latitude": 37.569012947089,
+          "longitude": 126.98117032609,
+          "accuracy": 19.7291662693024,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:25.031714Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "6dd6742f-370b-425d-878b-64c8bce50672",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56908460315176,
+          "longitude": 126.98126072715172,
+          "accuracy": 15.031714916229248,
+          "timestamp": "2025-11-18T14:31:25.031714Z",
+          "speed": 2.253592962536164,
+          "heading": 109.12606332302093
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "6dd6742f-370b-425d-878b-64c8bce50672",
+          "timestamp": "2025-11-18T14:31:25.031Z",
+          "latitude": 37.5690846031518,
+          "longitude": 126.981260727152,
+          "accuracy": 15.0317149162292,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:30.378513Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "2d09155e-8a80-43d0-b3fe-b4ca517aaa1e",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56915685718768,
+          "longitude": 126.98135188261465,
+          "accuracy": 10.37851357460022,
+          "timestamp": "2025-11-18T14:31:30.378513Z",
+          "speed": 2.272398201511893,
+          "heading": 109.66074318885804
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "2d09155e-8a80-43d0-b3fe-b4ca517aaa1e",
+          "timestamp": "2025-11-18T14:31:30.378Z",
+          "latitude": 37.5691568571877,
+          "longitude": 126.981351882615,
+          "accuracy": 10.3785135746002,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:35.690909Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "2003dff8-aca2-4e8e-8249-aa155bcc0cdb",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56922864631704,
+          "longitude": 126.98144245155291,
+          "accuracy": 15.690909147262573,
+          "timestamp": "2025-11-18T14:31:35.690909Z",
+          "speed": 2.2577757420177647,
+          "heading": 110.19198274612427
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "2003dff8-aca2-4e8e-8249-aa155bcc0cdb",
+          "timestamp": "2025-11-18T14:31:35.690Z",
+          "latitude": 37.569228646317,
+          "longitude": 126.981442451553,
+          "accuracy": 15.6909091472626,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:41.033308Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "4c2e7275-e591-4ee5-9350-1325fdc988eb",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56930084090297,
+          "longitude": 126.98153353201391,
+          "accuracy": 11.033308506011963,
+          "timestamp": "2025-11-18T14:31:41.033308Z",
+          "speed": 2.2705262972516125,
+          "heading": 110.7262226819992
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "4c2e7275-e591-4ee5-9350-1325fdc988eb",
+          "timestamp": "2025-11-18T14:31:41.033Z",
+          "latitude": 37.569300840903,
+          "longitude": 126.981533532014,
+          "accuracy": 11.033308506012,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:46.294623Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "dcd6907c-422c-48cf-8a53-37a524918834",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56937193975255,
+          "longitude": 126.9816232300974,
+          "accuracy": 16.294623374938965,
+          "timestamp": "2025-11-18T14:31:46.294623Z",
+          "speed": 2.2360642136422504,
+          "heading": 111.25235416889191
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "dcd6907c-422c-48cf-8a53-37a524918834",
+          "timestamp": "2025-11-18T14:31:46.294Z",
+          "latitude": 37.5693719397525,
+          "longitude": 126.981623230097,
+          "accuracy": 16.294623374939,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:51.564782Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "08889be3-9451-414a-aba7-b5ff4696ae93",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5694431581175,
+          "longitude": 126.98171307896109,
+          "accuracy": 11.56478238105774,
+          "timestamp": "2025-11-18T14:31:51.564782Z",
+          "speed": 2.239821911400295,
+          "heading": 111.77937006950378
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "08889be3-9451-414a-aba7-b5ff4696ae93",
+          "timestamp": "2025-11-18T14:31:51.564Z",
+          "latitude": 37.5694431581175,
+          "longitude": 126.981713078961,
+          "accuracy": 11.5647823810577,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:31:56.845412Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "a7760ec0-10ce-4c03-a572-876d62b8b263",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.569514517983876,
+          "longitude": 126.98180310634254,
+          "accuracy": 16.845412492752075,
+          "timestamp": "2025-11-18T14:31:56.845412Z",
+          "speed": 2.2442710657654263,
+          "heading": 112.30743308067322
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "a7760ec0-10ce-4c03-a572-876d62b8b263",
+          "timestamp": "2025-11-18T14:31:56.845Z",
+          "latitude": 37.5695145179839,
+          "longitude": 126.981803106343,
+          "accuracy": 16.8454124927521,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:02.143039Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "5cdeeab6-98bb-4266-ab67-978815924141",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56958610753433,
+          "longitude": 126.98189342349269,
+          "accuracy": 12.143039226531982,
+          "timestamp": "2025-11-18T14:32:02.143039Z",
+          "speed": 2.251493560174176,
+          "heading": 112.83719575405121
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "5cdeeab6-98bb-4266-ab67-978815924141",
+          "timestamp": "2025-11-18T14:32:02.143Z",
+          "latitude": 37.5695861075343,
+          "longitude": 126.981893423493,
+          "accuracy": 12.143039226532,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:07.425746Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "3e522126-835c-46ee-8022-0d0b12d943ac",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56965749547288,
+          "longitude": 126.9819834862899,
+          "accuracy": 17.42574667930603,
+          "timestamp": "2025-11-18T14:32:07.425746Z",
+          "speed": 2.245151782169871,
+          "heading": 113.36546649932862
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "3e522126-835c-46ee-8022-0d0b12d943ac",
+          "timestamp": "2025-11-18T14:32:07.425Z",
+          "latitude": 37.5696574954729,
+          "longitude": 126.98198348629,
+          "accuracy": 17.425746679306,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:12.697255Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "536fef9a-1fa8-4315-b2b0-94935d9535c0",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56972873207363,
+          "longitude": 126.98207335815982,
+          "accuracy": 12.69725513458252,
+          "timestamp": "2025-11-18T14:32:12.697255Z",
+          "speed": 2.2403911333764515,
+          "heading": 113.89261734485626
+        },
+        "batteryLevel": 97,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "536fef9a-1fa8-4315-b2b0-94935d9535c0",
+          "timestamp": "2025-11-18T14:32:12.697Z",
+          "latitude": 37.5697287320736,
+          "longitude": 126.98207335816,
+          "accuracy": 12.6972551345825,
+          "batteryLevel": 97
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:18.246479Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "9c0a98cb-5b08-4964-9688-484eabead5c4",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.569803721598674,
+          "longitude": 126.98216796470716,
+          "accuracy": 18.246479988098145,
+          "timestamp": "2025-11-18T14:32:18.246479Z",
+          "speed": 2.3584194474053914,
+          "heading": 114.44753983020783
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "9c0a98cb-5b08-4964-9688-484eabead5c4",
+          "timestamp": "2025-11-18T14:32:18.246Z",
+          "latitude": 37.5698037215987,
+          "longitude": 126.982167964707,
+          "accuracy": 18.2464799880981,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:23.543744Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "a3312f6c-2f63-455a-bb7f-9c89d1973681",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.569875306255106,
+          "longitude": 126.98225827568304,
+          "accuracy": 13.543744564056396,
+          "timestamp": "2025-11-18T14:32:23.543744Z",
+          "speed": 2.251335272667796,
+          "heading": 114.97726628780364
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "a3312f6c-2f63-455a-bb7f-9c89d1973681",
+          "timestamp": "2025-11-18T14:32:23.543Z",
+          "latitude": 37.5698753062551,
+          "longitude": 126.982258275683,
+          "accuracy": 13.5437445640564,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:28.833841Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "7f1ec59f-b496-45fe-b4de-e71c13fd8883",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.56994679404916,
+          "longitude": 126.98234846445763,
+          "accuracy": 18.83384132385254,
+          "timestamp": "2025-11-18T14:32:28.833841Z",
+          "speed": 2.248287873904732,
+          "heading": 115.50627596378327
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "7f1ec59f-b496-45fe-b4de-e71c13fd8883",
+          "timestamp": "2025-11-18T14:32:28.833Z",
+          "latitude": 37.5699467940492,
+          "longitude": 126.982348464458,
+          "accuracy": 18.8338413238525,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:34.117409Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "f0bb8aa9-951b-4280-b8d1-a4b9aa446c2d",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57001819361223,
+          "longitude": 126.9824385419203,
+          "accuracy": 14.117408990859985,
+          "timestamp": "2025-11-18T14:32:34.117409Z",
+          "speed": 2.2455119364901206,
+          "heading": 116.034632730484
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "f0bb8aa9-951b-4280-b8d1-a4b9aa446c2d",
+          "timestamp": "2025-11-18T14:32:34.117Z",
+          "latitude": 37.5700181936122,
+          "longitude": 126.98243854192,
+          "accuracy": 14.11740899086,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:39.363398Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "bd46394c-dcee-4282-9c04-8450d87d5ac9",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.570089085369496,
+          "longitude": 126.98252797873678,
+          "accuracy": 19.363399028778076,
+          "timestamp": "2025-11-18T14:32:39.363398Z",
+          "speed": 2.2295404102198413,
+          "heading": 116.55923173427581
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "bd46394c-dcee-4282-9c04-8450d87d5ac9",
+          "timestamp": "2025-11-18T14:32:39.363Z",
+          "latitude": 37.5700890853695,
+          "longitude": 126.982527978737,
+          "accuracy": 19.3633990287781,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:44.651529Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "0279790f-6402-452e-856c-a62d5e6a3457",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57016054658954,
+          "longitude": 126.9826181339857,
+          "accuracy": 14.651529312133789,
+          "timestamp": "2025-11-18T14:32:44.651529Z",
+          "speed": 2.2474488974702895,
+          "heading": 117.08804476261139
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "0279790f-6402-452e-856c-a62d5e6a3457",
+          "timestamp": "2025-11-18T14:32:44.651Z",
+          "latitude": 37.5701605465895,
+          "longitude": 126.982618133986,
+          "accuracy": 14.6515293121338,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:49.957796Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "be9ccb1a-a1f3-435a-9bc1-3a2482f3f4d1",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.570232252907104,
+          "longitude": 126.98270859844887,
+          "accuracy": 19.957796812057495,
+          "timestamp": "2025-11-18T14:32:49.957796Z",
+          "speed": 2.2551561089197403,
+          "heading": 117.61867151260375
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "be9ccb1a-a1f3-435a-9bc1-3a2482f3f4d1",
+          "timestamp": "2025-11-18T14:32:49.957Z",
+          "latitude": 37.5702322529071,
+          "longitude": 126.982708598449,
+          "accuracy": 19.9577968120575,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:32:55.250152Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "2e4cd06f-b10b-4bcb-bfe6-6a7d99531aaa",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5703037712284,
+          "longitude": 126.98279882573654,
+          "accuracy": 15.250152587890625,
+          "timestamp": "2025-11-18T14:32:55.250152Z",
+          "speed": 2.2492425645087923,
+          "heading": 118.14790709018708
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "2e4cd06f-b10b-4bcb-bfe6-6a7d99531aaa",
+          "timestamp": "2025-11-18T14:32:55.250Z",
+          "latitude": 37.5703037712284,
+          "longitude": 126.982798825737,
+          "accuracy": 15.2501525878906,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:00.542645Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "152910c1-f71b-463c-ba5f-1211ffa9d9a2",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.570375291408716,
+          "longitude": 126.98288905536955,
+          "accuracy": 10.542645931243896,
+          "timestamp": "2025-11-18T14:33:00.542645Z",
+          "speed": 2.249299950805372,
+          "heading": 118.6771564245224
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "152910c1-f71b-463c-ba5f-1211ffa9d9a2",
+          "timestamp": "2025-11-18T14:33:00.542Z",
+          "latitude": 37.5703752914087,
+          "longitude": 126.98288905537,
+          "accuracy": 10.5426459312439,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:05.815976Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "1b4cb033-5425-4655-b263-dab1e58ac415",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57044655263424,
+          "longitude": 126.982978958306,
+          "accuracy": 15.815976619720459,
+          "timestamp": "2025-11-18T14:33:05.815976Z",
+          "speed": 2.2411547837133847,
+          "heading": 119.20448949337006
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "1b4cb033-5425-4655-b263-dab1e58ac415",
+          "timestamp": "2025-11-18T14:33:05.815Z",
+          "latitude": 37.5704465526342,
+          "longitude": 126.982978958306,
+          "accuracy": 15.8159766197205,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:11.084211Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "4a070506-a23b-474b-a41f-c713f4159402",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.570517745001894,
+          "longitude": 126.9830687743716,
+          "accuracy": 11.084211826324463,
+          "timestamp": "2025-11-18T14:33:11.084211Z",
+          "speed": 2.2389881436368606,
+          "heading": 119.73131301403046
+        },
+        "batteryLevel": 96,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "4a070506-a23b-474b-a41f-c713f4159402",
+          "timestamp": "2025-11-18T14:33:11.084Z",
+          "latitude": 37.5705177450019,
+          "longitude": 126.983068774372,
+          "accuracy": 11.0842118263245,
+          "batteryLevel": 96
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:16.363028Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "990614a8-5c3a-45f1-aff3-6dc90436d7b4",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57058908035948,
+          "longitude": 126.98315877083284,
+          "accuracy": 16.363028287887573,
+          "timestamp": "2025-11-18T14:33:16.363028Z",
+          "speed": 2.2434840799813545,
+          "heading": 120.25919466018676
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "990614a8-5c3a-45f1-aff3-6dc90436d7b4",
+          "timestamp": "2025-11-18T14:33:16.363Z",
+          "latitude": 37.5705890803595,
+          "longitude": 126.983158770833,
+          "accuracy": 16.3630282878876,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:21.656506Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "268c91db-f07c-4fe5-acbe-440a0cf3cfe5",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57066061384291,
+          "longitude": 126.98324901724901,
+          "accuracy": 11.656506061553955,
+          "timestamp": "2025-11-18T14:33:21.656506Z",
+          "speed": 2.249714022565303,
+          "heading": 120.7885424375534
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "268c91db-f07c-4fe5-acbe-440a0cf3cfe5",
+          "timestamp": "2025-11-18T14:33:21.656Z",
+          "latitude": 37.5706606138429,
+          "longitude": 126.983249017249,
+          "accuracy": 11.656506061554,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:27.065356Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "e921844b-8a48-43de-94e0-e83ee990452d",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57073370641309,
+          "longitude": 126.98334123060408,
+          "accuracy": 17.065356254577637,
+          "timestamp": "2025-11-18T14:33:27.065356Z",
+          "speed": 2.298745879426063,
+          "heading": 121.32942745685577
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "e921844b-8a48-43de-94e0-e83ee990452d",
+          "timestamp": "2025-11-18T14:33:27.065Z",
+          "latitude": 37.5707337064131,
+          "longitude": 126.983341230604,
+          "accuracy": 17.0653562545776,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:32.418459Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "055a813f-32e7-4c4b-ba0c-e86cf04279cd",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57080604564499,
+          "longitude": 126.98343249354998,
+          "accuracy": 12.418459415435791,
+          "timestamp": "2025-11-18T14:33:32.418459Z",
+          "speed": 2.2750524396667573,
+          "heading": 121.8647377729416
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "055a813f-32e7-4c4b-ba0c-e86cf04279cd",
+          "timestamp": "2025-11-18T14:33:32.418Z",
+          "latitude": 37.570806045645,
+          "longitude": 126.98343249355,
+          "accuracy": 12.4184594154358,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:37.743217Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "d7701116-054f-4b7c-8e57-6c2887e2f59f",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.570878001841336,
+          "longitude": 126.98352327325944,
+          "accuracy": 17.743217945098877,
+          "timestamp": "2025-11-18T14:33:37.743217Z",
+          "speed": 2.263004962247068,
+          "heading": 122.39721362590791
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "d7701116-054f-4b7c-8e57-6c2887e2f59f",
+          "timestamp": "2025-11-18T14:33:37.743Z",
+          "latitude": 37.5708780018413,
+          "longitude": 126.983523273259,
+          "accuracy": 17.7432179450989,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:43.076100Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "7a5190ae-29df-4f33-aa9c-dc27b2a74301",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57095006781977,
+          "longitude": 126.98361419146963,
+          "accuracy": 13.07610034942627,
+          "timestamp": "2025-11-18T14:33:43.076100Z",
+          "speed": 2.266456486543549,
+          "heading": 122.93050186634065
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "7a5190ae-29df-4f33-aa9c-dc27b2a74301",
+          "timestamp": "2025-11-18T14:33:43.076Z",
+          "latitude": 37.5709500678198,
+          "longitude": 126.98361419147,
+          "accuracy": 13.0761003494263,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:48.440983Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "ed04094c-49ef-4318-ad2e-a7f79dc64f48",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.571022566237964,
+          "longitude": 126.98370565524444,
+          "accuracy": 18.440983295440674,
+          "timestamp": "2025-11-18T14:33:48.440983Z",
+          "speed": 2.280055499438101,
+          "heading": 123.46699016094209
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "ed04094c-49ef-4318-ad2e-a7f79dc64f48",
+          "timestamp": "2025-11-18T14:33:48.440Z",
+          "latitude": 37.571022566238,
+          "longitude": 126.983705655244,
+          "accuracy": 18.4409832954407,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:53.773466Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "75383285-d04a-409b-b14a-49bf158d0063",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.571094626819765,
+          "longitude": 126.98379656664625,
+          "accuracy": 13.773466348648071,
+          "timestamp": "2025-11-18T14:33:53.773466Z",
+          "speed": 2.2662845644942076,
+          "heading": 124.00023846626283
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "75383285-d04a-409b-b14a-49bf158d0063",
+          "timestamp": "2025-11-18T14:33:53.773Z",
+          "latitude": 37.5710946268198,
+          "longitude": 126.983796566646,
+          "accuracy": 13.7734663486481,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:33:59.104985Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "3fc56ed0-2c27-44ca-bdca-1a174dccc487",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57116667437875,
+          "longitude": 126.98388746161852,
+          "accuracy": 19.10498571395874,
+          "timestamp": "2025-11-18T14:33:59.104985Z",
+          "speed": 2.2658739046482728,
+          "heading": 124.53339040279388
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "3fc56ed0-2c27-44ca-bdca-1a174dccc487",
+          "timestamp": "2025-11-18T14:33:59.104Z",
+          "latitude": 37.5711666743788,
+          "longitude": 126.983887461619,
+          "accuracy": 19.1049857139587,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:05.035735Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "ae638bb6-727b-42f2-8817-a22389873d56",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57124681964436,
+          "longitude": 126.98398857263182,
+          "accuracy": 15.035735368728638,
+          "timestamp": "2025-11-18T14:34:05.035735Z",
+          "speed": 2.5205430375707616,
+          "heading": 125.12646536827089
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "ae638bb6-727b-42f2-8817-a22389873d56",
+          "timestamp": "2025-11-18T14:34:05.035Z",
+          "latitude": 37.5712468196444,
+          "longitude": 126.983988572632,
+          "accuracy": 15.0357353687286,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:10.306774Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "85dd32b1-83bb-4ae4-88f2-3a91096a1e33",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57131804989479,
+          "longitude": 126.98407843649021,
+          "accuracy": 10.306773900985718,
+          "timestamp": "2025-11-18T14:34:10.306774Z",
+          "speed": 2.240167515485234,
+          "heading": 125.65356922149658
+        },
+        "batteryLevel": 95,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "85dd32b1-83bb-4ae4-88f2-3a91096a1e33",
+          "timestamp": "2025-11-18T14:34:10.306Z",
+          "latitude": 37.5713180498948,
+          "longitude": 126.98407843649,
+          "accuracy": 10.3067739009857,
+          "batteryLevel": 95
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:15.606894Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "b7f8fc94-0af3-41f9-a9de-87fd80e5687b",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57138967314926,
+          "longitude": 126.98416879616123,
+          "accuracy": 15.606894731521606,
+          "timestamp": "2025-11-18T14:34:15.606894Z",
+          "speed": 2.252526281160986,
+          "heading": 126.18358130455017
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "b7f8fc94-0af3-41f9-a9de-87fd80e5687b",
+          "timestamp": "2025-11-18T14:34:15.606Z",
+          "latitude": 37.5713896731493,
+          "longitude": 126.984168796161,
+          "accuracy": 15.6068947315216,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:20.901100Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "de5db399-ce4d-4bd7-bdfc-dcbb6a00b9d7",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57146121647551,
+          "longitude": 126.98425905499508,
+          "accuracy": 10.901100873947144,
+          "timestamp": "2025-11-18T14:34:20.901100Z",
+          "speed": 2.250011485257862,
+          "heading": 126.71300191879273
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "de5db399-ce4d-4bd7-bdfc-dcbb6a00b9d7",
+          "timestamp": "2025-11-18T14:34:20.901Z",
+          "latitude": 37.5714612164755,
+          "longitude": 126.984259054995,
+          "accuracy": 10.9011008739471,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:26.171421Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "4308c428-45ff-4d08-b1ed-b4b52b887094",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.571532437021666,
+          "longitude": 126.98434890661058,
+          "accuracy": 16.17142128944397,
+          "timestamp": "2025-11-18T14:34:26.171421Z",
+          "speed": 2.2398590957045963,
+          "heading": 127.2400339603424
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "4308c428-45ff-4d08-b1ed-b4b52b887094",
+          "timestamp": "2025-11-18T14:34:26.171Z",
+          "latitude": 37.5715324370217,
+          "longitude": 126.984348906611,
+          "accuracy": 16.171421289444,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:31.494079Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "c7fdd361-288f-4fb6-9795-d8f6296cac9b",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.571604364830094,
+          "longitude": 126.98443965050592,
+          "accuracy": 11.494079113006592,
+          "timestamp": "2025-11-18T14:34:31.494079Z",
+          "speed": 2.2621011386386725,
+          "heading": 127.77229974269866
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "c7fdd361-288f-4fb6-9795-d8f6296cac9b",
+          "timestamp": "2025-11-18T14:34:31.494Z",
+          "latitude": 37.5716043648301,
+          "longitude": 126.984439650506,
+          "accuracy": 11.4940791130066,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:36.826802Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "f5f3acba-e9cb-459a-b828-fda9263255f2",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57167642865632,
+          "longitude": 126.98453056600088,
+          "accuracy": 16.826802253723145,
+          "timestamp": "2025-11-18T14:34:36.826802Z",
+          "speed": 2.2663777489230688,
+          "heading": 128.30557205677033
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "f5f3acba-e9cb-459a-b828-fda9263255f2",
+          "timestamp": "2025-11-18T14:34:36.826Z",
+          "latitude": 37.5716764286563,
+          "longitude": 126.984530566001,
+          "accuracy": 16.8268022537231,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:42.094938Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "96fb1d85-acb3-4fc8-8de7-63a04ae8f5e5",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57174761969334,
+          "longitude": 126.98462038038775,
+          "accuracy": 12.09493899345398,
+          "timestamp": "2025-11-18T14:34:42.094938Z",
+          "speed": 2.2389278104044514,
+          "heading": 128.8323857307434
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "96fb1d85-acb3-4fc8-8de7-63a04ae8f5e5",
+          "timestamp": "2025-11-18T14:34:42.094Z",
+          "latitude": 37.5717476196933,
+          "longitude": 126.984620380388,
+          "accuracy": 12.094938993454,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:47.365722Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "e2cf5ec3-4a92-4ad1-bbf1-993f7f2a4086",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.571818846499596,
+          "longitude": 126.98471023990098,
+          "accuracy": 17.36572265625,
+          "timestamp": "2025-11-18T14:34:47.365722Z",
+          "speed": 2.2400516666336254,
+          "heading": 129.35946409702302
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "e2cf5ec3-4a92-4ad1-bbf1-993f7f2a4086",
+          "timestamp": "2025-11-18T14:34:47.365Z",
+          "latitude": 37.5718188464996,
+          "longitude": 126.984710239901,
+          "accuracy": 17.36572265625,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:52.629448Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "80a9676b-6c9f-4e2b-a791-285a4244fd90",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57188997792553,
+          "longitude": 126.98479997908268,
+          "accuracy": 12.629448175430298,
+          "timestamp": "2025-11-18T14:34:52.629448Z",
+          "speed": 2.2370509284588405,
+          "heading": 129.88583664894105
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "80a9676b-6c9f-4e2b-a791-285a4244fd90",
+          "timestamp": "2025-11-18T14:34:52.629Z",
+          "latitude": 37.5718899779255,
+          "longitude": 126.984799979083,
+          "accuracy": 12.6294481754303,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:34:57.987334Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "89ef264e-2d35-4446-ae1b-b2a8b3d2f771",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57196238179464,
+          "longitude": 126.98489132357467,
+          "accuracy": 17.987334489822388,
+          "timestamp": "2025-11-18T14:34:57.987334Z",
+          "speed": 2.2770675896683596,
+          "heading": 130.42162528038025
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "89ef264e-2d35-4446-ae1b-b2a8b3d2f771",
+          "timestamp": "2025-11-18T14:34:57.987Z",
+          "latitude": 37.5719623817946,
+          "longitude": 126.984891323575,
+          "accuracy": 17.9873344898224,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:03.298710Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "8406fb70-a0da-48ea-8423-9a379c374950",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57203415714405,
+          "longitude": 126.98498187512821,
+          "accuracy": 13.298710346221924,
+          "timestamp": "2025-11-18T14:35:03.298710Z",
+          "speed": 2.257299848907178,
+          "heading": 130.9527628660202
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "8406fb70-a0da-48ea-8423-9a379c374950",
+          "timestamp": "2025-11-18T14:35:03.298Z",
+          "latitude": 37.5720341571441,
+          "longitude": 126.984981875128,
+          "accuracy": 13.2987103462219,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:08.574710Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "45128cf5-c15b-406d-afe5-e017f89fa26f",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.572105454438436,
+          "longitude": 126.98507182356903,
+          "accuracy": 18.57471013069153,
+          "timestamp": "2025-11-18T14:35:08.574710Z",
+          "speed": 2.2422641734806885,
+          "heading": 131.48036284446715
+        },
+        "batteryLevel": 94,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "45128cf5-c15b-406d-afe5-e017f89fa26f",
+          "timestamp": "2025-11-18T14:35:08.574Z",
+          "latitude": 37.5721054544384,
+          "longitude": 126.985071823569,
+          "accuracy": 18.5747101306915,
+          "batteryLevel": 94
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:13.872269Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "a139871e-2b7b-4acc-980e-157753d477ab",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57217704308355,
+          "longitude": 126.985162139577,
+          "accuracy": 13.872269868850708,
+          "timestamp": "2025-11-18T14:35:13.872269Z",
+          "speed": 2.251425928260001,
+          "heading": 132.01011881828308
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "a139871e-2b7b-4acc-980e-157753d477ab",
+          "timestamp": "2025-11-18T14:35:13.872Z",
+          "latitude": 37.5721770430835,
+          "longitude": 126.985162139577,
+          "accuracy": 13.8722698688507,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:19.145183Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "fa3c34b0-ee37-450b-aa9d-b3f9c5bff8d8",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57224829867079,
+          "longitude": 126.98525203540022,
+          "accuracy": 19.145183324813843,
+          "timestamp": "2025-11-18T14:35:19.145183Z",
+          "speed": 2.2409503556698374,
+          "heading": 132.5374101638794
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "fa3c34b0-ee37-450b-aa9d-b3f9c5bff8d8",
+          "timestamp": "2025-11-18T14:35:19.145Z",
+          "latitude": 37.5722482986708,
+          "longitude": 126.9852520354,
+          "accuracy": 19.1451833248138,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:24.402502Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "161fea4e-523b-47f0-9570-2c3a8bc3100c",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.572319343531454,
+          "longitude": 126.98534166537146,
+          "accuracy": 14.40250301361084,
+          "timestamp": "2025-11-18T14:35:24.402502Z",
+          "speed": 2.2343220495283056,
+          "heading": 133.06314213275908
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "161fea4e-523b-47f0-9570-2c3a8bc3100c",
+          "timestamp": "2025-11-18T14:35:24.402Z",
+          "latitude": 37.5723193435315,
+          "longitude": 126.985341665371,
+          "accuracy": 14.4025030136108,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:29.689901Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "9868fd18-e3b0-4b8d-901c-950b7bf57f0e",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57239079486357,
+          "longitude": 126.9854318081458,
+          "accuracy": 19.68990159034729,
+          "timestamp": "2025-11-18T14:35:29.689901Z",
+          "speed": 2.2471042798170293,
+          "heading": 133.59188199043274
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "9868fd18-e3b0-4b8d-901c-950b7bf57f0e",
+          "timestamp": "2025-11-18T14:35:29.689Z",
+          "latitude": 37.5723907948636,
+          "longitude": 126.985431808146,
+          "accuracy": 19.6899015903473,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:34.983838Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "f5b44d04-f947-430c-be4a-7d28439e53d9",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57246233455877,
+          "longitude": 126.98552206239873,
+          "accuracy": 14.98383903503418,
+          "timestamp": "2025-11-18T14:35:34.983838Z",
+          "speed": 2.249882169462472,
+          "heading": 134.12127573490142
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "f5b44d04-f947-430c-be4a-7d28439e53d9",
+          "timestamp": "2025-11-18T14:35:34.983Z",
+          "latitude": 37.5724623345588,
+          "longitude": 126.985522062399,
+          "accuracy": 14.9838390350342,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:40.330280Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "d697a429-f2c7-4500-b299-fcef82b46ed8",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.572534583768324,
+          "longitude": 126.98561321177272,
+          "accuracy": 10.330280542373657,
+          "timestamp": "2025-11-18T14:35:40.330280Z",
+          "speed": 2.272194890055199,
+          "heading": 134.65591988563537
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "d697a429-f2c7-4500-b299-fcef82b46ed8",
+          "timestamp": "2025-11-18T14:35:40.330Z",
+          "latitude": 37.5725345837683,
+          "longitude": 126.985613211773,
+          "accuracy": 10.3302805423737,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:45.592932Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "ab901cf6-fdd2-4e1e-ab0c-fcadd60491b9",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57260570067972,
+          "longitude": 126.98570293264294,
+          "accuracy": 15.592931985855103,
+          "timestamp": "2025-11-18T14:35:45.592932Z",
+          "speed": 2.2365837068618495,
+          "heading": 135.18218502998351
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "ab901cf6-fdd2-4e1e-ab0c-fcadd60491b9",
+          "timestamp": "2025-11-18T14:35:45.592Z",
+          "latitude": 37.5726057006797,
+          "longitude": 126.985702932643,
+          "accuracy": 15.5929319858551,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:51.085280Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "3e8cc896-fa2a-47cf-8abe-5592b92087ae",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57267992160771,
+          "longitude": 126.98579656953065,
+          "accuracy": 11.085280656814575,
+          "timestamp": "2025-11-18T14:35:51.085280Z",
+          "speed": 2.3342020060104196,
+          "heading": 135.73141989707946
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "3e8cc896-fa2a-47cf-8abe-5592b92087ae",
+          "timestamp": "2025-11-18T14:35:51.085Z",
+          "latitude": 37.5726799216077,
+          "longitude": 126.985796569531,
+          "accuracy": 11.0852806568146,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:35:56.348013Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "55f9929e-bdbe-4b39-b7e7-fe43b0193873",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.572751039624215,
+          "longitude": 126.98588629179505,
+          "accuracy": 16.348013877868652,
+          "timestamp": "2025-11-18T14:35:56.348013Z",
+          "speed": 2.23661627921453,
+          "heading": 136.2576932191849
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "55f9929e-bdbe-4b39-b7e7-fe43b0193873",
+          "timestamp": "2025-11-18T14:35:56.348Z",
+          "latitude": 37.5727510396242,
+          "longitude": 126.985886291795,
+          "accuracy": 16.3480138778687,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:01.615404Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "73af9347-65a5-4cec-aa39-6d78f0634015",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.572822220576775,
+          "longitude": 126.98597609345941,
+          "accuracy": 11.6154043674469,
+          "timestamp": "2025-11-18T14:36:01.615404Z",
+          "speed": 2.2385945091393027,
+          "heading": 136.7844322681427
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "73af9347-65a5-4cec-aa39-6d78f0634015",
+          "timestamp": "2025-11-18T14:36:01.615Z",
+          "latitude": 37.5728222205768,
+          "longitude": 126.985976093459,
+          "accuracy": 11.6154043674469,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:06.874311Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "e31de640-ae96-483a-8f4c-7ba888d987fa",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57289328688222,
+          "longitude": 126.98606575048531,
+          "accuracy": 16.874310970306396,
+          "timestamp": "2025-11-18T14:36:06.874311Z",
+          "speed": 2.2349878648444883,
+          "heading": 137.31032292842866
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "e31de640-ae96-483a-8f4c-7ba888d987fa",
+          "timestamp": "2025-11-18T14:36:06.874Z",
+          "latitude": 37.5728932868822,
+          "longitude": 126.986065750485,
+          "accuracy": 16.8743109703064,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:12.143346Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "56b42063-b29a-46ac-b332-650d359dc940",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.572964490059256,
+          "longitude": 126.986155580188,
+          "accuracy": 12.143346071243286,
+          "timestamp": "2025-11-18T14:36:12.143346Z",
+          "speed": 2.2392913159444006,
+          "heading": 137.83722643852235
+        },
+        "batteryLevel": 93,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "56b42063-b29a-46ac-b332-650d359dc940",
+          "timestamp": "2025-11-18T14:36:12.143Z",
+          "latitude": 37.5729644900593,
+          "longitude": 126.986155580188,
+          "accuracy": 12.1433460712433,
+          "batteryLevel": 93
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:17.466816Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "7eb37793-a956-45f4-8167-b3f0b10fd4cd",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5730364288446,
+          "longitude": 126.98624633793177,
+          "accuracy": 17.466816186904907,
+          "timestamp": "2025-11-18T14:36:17.466816Z",
+          "speed": 2.2624246077494012,
+          "heading": 138.3695734500885
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "7eb37793-a956-45f4-8167-b3f0b10fd4cd",
+          "timestamp": "2025-11-18T14:36:17.466Z",
+          "latitude": 37.5730364288446,
+          "longitude": 126.986246337932,
+          "accuracy": 17.4668161869049,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:22.740383Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "64054c76-1a83-4a7a-b01b-5fd12c45703d",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57310769326622,
+          "longitude": 126.98633624490043,
+          "accuracy": 12.740383386611938,
+          "timestamp": "2025-11-18T14:36:22.740383Z",
+          "speed": 2.241215261868583,
+          "heading": 138.8969301700592
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "64054c76-1a83-4a7a-b01b-5fd12c45703d",
+          "timestamp": "2025-11-18T14:36:22.740Z",
+          "latitude": 37.5731076932662,
+          "longitude": 126.9863362449,
+          "accuracy": 12.7403833866119,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:27.999692Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "3a163dac-7bc8-4325-b687-8ca1e2110156",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.573178765003746,
+          "longitude": 126.98642590877942,
+          "accuracy": 17.9996919631958,
+          "timestamp": "2025-11-18T14:36:27.999692Z",
+          "speed": 2.2351544166378208,
+          "heading": 139.4228610277176
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "3a163dac-7bc8-4325-b687-8ca1e2110156",
+          "timestamp": "2025-11-18T14:36:27.999Z",
+          "latitude": 37.5731787650037,
+          "longitude": 126.986425908779,
+          "accuracy": 17.9996919631958,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:33.255430Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "b554389e-1294-4b8c-b854-32ff15db01c3",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.573249788496945,
+          "longitude": 126.98651551179354,
+          "accuracy": 13.255430459976196,
+          "timestamp": "2025-11-18T14:36:33.255430Z",
+          "speed": 2.2336361021766584,
+          "heading": 139.94843487739564
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "b554389e-1294-4b8c-b854-32ff15db01c3",
+          "timestamp": "2025-11-18T14:36:33.255Z",
+          "latitude": 37.5732497884969,
+          "longitude": 126.986515511794,
+          "accuracy": 13.2554304599762,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:38.534006Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "597242c0-208a-46a7-b231-e790b9bd5104",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57332112060044,
+          "longitude": 126.98660550414942,
+          "accuracy": 18.534006118774414,
+          "timestamp": "2025-11-18T14:36:38.534006Z",
+          "speed": 2.243340594707349,
+          "heading": 140.47629244327544
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "597242c0-208a-46a7-b231-e790b9bd5104",
+          "timestamp": "2025-11-18T14:36:38.534Z",
+          "latitude": 37.5733211206004,
+          "longitude": 126.986605504149,
+          "accuracy": 18.5340061187744,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:43.879701Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "481f1e7e-257e-4fab-9bcc-cdd93f9ac0c6",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57339335972876,
+          "longitude": 126.98669664080495,
+          "accuracy": 13.879701614379883,
+          "timestamp": "2025-11-18T14:36:43.879701Z",
+          "speed": 2.2718647434646,
+          "heading": 141.010861992836
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "481f1e7e-257e-4fab-9bcc-cdd93f9ac0c6",
+          "timestamp": "2025-11-18T14:36:43.879Z",
+          "latitude": 37.5733933597288,
+          "longitude": 126.986696640805,
+          "accuracy": 13.8797016143799,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:49.188627Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "16065990-7750-41bd-8aa0-2b17ab7815f7",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57346510196698,
+          "longitude": 126.98678715058551,
+          "accuracy": 19.188627243041992,
+          "timestamp": "2025-11-18T14:36:49.188627Z",
+          "speed": 2.2562368433568643,
+          "heading": 141.5417545557022
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "16065990-7750-41bd-8aa0-2b17ab7815f7",
+          "timestamp": "2025-11-18T14:36:49.188Z",
+          "latitude": 37.573465101967,
+          "longitude": 126.986787150586,
+          "accuracy": 19.188627243042,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:54.455631Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "74d14902-6d24-48cd-88de-d6fc81cb2bd4",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57353627769367,
+          "longitude": 126.98687694565692,
+          "accuracy": 14.455631017684937,
+          "timestamp": "2025-11-18T14:36:54.455631Z",
+          "speed": 2.2384194286219325,
+          "heading": 142.0684549331665
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "74d14902-6d24-48cd-88de-d6fc81cb2bd4",
+          "timestamp": "2025-11-18T14:36:54.455Z",
+          "latitude": 37.5735362776937,
+          "longitude": 126.986876945657,
+          "accuracy": 14.4556310176849,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:36:59.805389Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "b6c2f558-35ae-4e0c-a420-34dd9cc4a3e0",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.573608571732365,
+          "longitude": 126.9869681515872,
+          "accuracy": 19.805389881134033,
+          "timestamp": "2025-11-18T14:36:59.805389Z",
+          "speed": 2.27358834763126,
+          "heading": 142.6034308195114
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "b6c2f558-35ae-4e0c-a420-34dd9cc4a3e0",
+          "timestamp": "2025-11-18T14:36:59.805Z",
+          "latitude": 37.5736085717324,
+          "longitude": 126.986968151587,
+          "accuracy": 19.805389881134,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:05.096287Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "00c464c0-2564-4a29-868d-139b11c36cf2",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57368007035513,
+          "longitude": 126.98705835402328,
+          "accuracy": 15.096287965774536,
+          "timestamp": "2025-11-18T14:37:05.096287Z",
+          "speed": 2.24857208247601,
+          "heading": 143.13252062797545
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "00c464c0-2564-4a29-868d-139b11c36cf2",
+          "timestamp": "2025-11-18T14:37:05.096Z",
+          "latitude": 37.5736800703551,
+          "longitude": 126.987058354023,
+          "accuracy": 15.0962879657745,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:10.352777Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "db89d8d2-4047-47a8-83a5-21411a0837c2",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57375110400045,
+          "longitude": 126.98714796984527,
+          "accuracy": 10.35277771949768,
+          "timestamp": "2025-11-18T14:37:10.352777Z",
+          "speed": 2.2339478606033216,
+          "heading": 143.65816960334777
+        },
+        "batteryLevel": 92,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "db89d8d2-4047-47a8-83a5-21411a0837c2",
+          "timestamp": "2025-11-18T14:37:10.352Z",
+          "latitude": 37.5737511040005,
+          "longitude": 126.987147969845,
+          "accuracy": 10.3527777194977,
+          "batteryLevel": 92
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:15.844387Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "19b48f99-c8f6-4bea-8c89-5b9a941d2d45",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57382531494063,
+          "longitude": 126.9872415941324,
+          "accuracy": 15.844387292861938,
+          "timestamp": "2025-11-18T14:37:15.844387Z",
+          "speed": 2.3338699495007726,
+          "heading": 144.2073305606842
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "19b48f99-c8f6-4bea-8c89-5b9a941d2d45",
+          "timestamp": "2025-11-18T14:37:15.844Z",
+          "latitude": 37.5738253149406,
+          "longitude": 126.987241594132,
+          "accuracy": 15.8443872928619,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:21.112282Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "f3fe2059-2c77-4a90-b433-a2e74db285b1",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.573896502707456,
+          "longitude": 126.9873314043936,
+          "accuracy": 11.112282037734985,
+          "timestamp": "2025-11-18T14:37:21.112282Z",
+          "speed": 2.2387926671365017,
+          "heading": 144.73412003517151
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "f3fe2059-2c77-4a90-b433-a2e74db285b1",
+          "timestamp": "2025-11-18T14:37:21.112Z",
+          "latitude": 37.5738965027075,
+          "longitude": 126.987331404394,
+          "accuracy": 11.112282037735,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:26.420846Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "62813b1a-45dc-431a-8d24-af2556f5d9b4",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.5739682400581,
+          "longitude": 126.987421908008,
+          "accuracy": 16.420845985412598,
+          "timestamp": "2025-11-18T14:37:26.420846Z",
+          "speed": 2.2560755123373264,
+          "heading": 145.26497642993928
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "62813b1a-45dc-431a-8d24-af2556f5d9b4",
+          "timestamp": "2025-11-18T14:37:26.420Z",
+          "latitude": 37.5739682400581,
+          "longitude": 126.987421908008,
+          "accuracy": 16.4208459854126,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:31.752145Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "7441c8db-12d4-4d72-85eb-e6ff1b991268",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.574040284652966,
+          "longitude": 126.98751279924075,
+          "accuracy": 11.752146005630493,
+          "timestamp": "2025-11-18T14:37:31.752145Z",
+          "speed": 2.265736974792879,
+          "heading": 145.79810643196106
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "7441c8db-12d4-4d72-85eb-e6ff1b991268",
+          "timestamp": "2025-11-18T14:37:31.752Z",
+          "latitude": 37.574040284653,
+          "longitude": 126.987512799241,
+          "accuracy": 11.7521460056305,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:37.678960Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "fd6939b8-367f-4a73-8321-cdda262870a9",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57412037674479,
+          "longitude": 126.98761384317017,
+          "accuracy": 17.6789608001709,
+          "timestamp": "2025-11-18T14:37:37.678960Z",
+          "speed": 2.5188221478405834,
+          "heading": 146.3907879114151
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "fd6939b8-367f-4a73-8321-cdda262870a9",
+          "timestamp": "2025-11-18T14:37:37.678Z",
+          "latitude": 37.5741203767448,
+          "longitude": 126.98761384317,
+          "accuracy": 17.6789608001709,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:42.967462Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "500f00fb-b538-41c1-bd06-3273b8d4a0ed",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.574191842981286,
+          "longitude": 126.98770400474783,
+          "accuracy": 12.967462301254272,
+          "timestamp": "2025-11-18T14:37:42.967462Z",
+          "speed": 2.2475458389076195,
+          "heading": 146.91963806152344
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "500f00fb-b538-41c1-bd06-3273b8d4a0ed",
+          "timestamp": "2025-11-18T14:37:42.967Z",
+          "latitude": 37.5741918429813,
+          "longitude": 126.987704004748,
+          "accuracy": 12.9674623012543,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:48.245228Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "8365bd77-b6d6-4aae-9550-56398e4443d6",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57426316414975,
+          "longitude": 126.98779398330811,
+          "accuracy": 18.24522876739502,
+          "timestamp": "2025-11-18T14:37:48.245228Z",
+          "speed": 2.2429825109747323,
+          "heading": 147.4474147081375
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "8365bd77-b6d6-4aae-9550-56398e4443d6",
+          "timestamp": "2025-11-18T14:37:48.245Z",
+          "latitude": 37.5742631641497,
+          "longitude": 126.987793983308,
+          "accuracy": 18.245228767395,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:53.516646Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "29b6ba93-6a86-4dfb-929e-9383e1d30254",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.574334399529405,
+          "longitude": 126.9878838536375,
+          "accuracy": 13.51664686203003,
+          "timestamp": "2025-11-18T14:37:53.516646Z",
+          "speed": 2.240283463057426,
+          "heading": 147.974556517601
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "29b6ba93-6a86-4dfb-929e-9383e1d30254",
+          "timestamp": "2025-11-18T14:37:53.516Z",
+          "latitude": 37.5743343995294,
+          "longitude": 126.987883853637,
+          "accuracy": 13.51664686203,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:37:58.823197Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "cbdf201d-14c6-4a83-aa84-86fd6f34d0cf",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.574406109677774,
+          "longitude": 126.98797432293361,
+          "accuracy": 18.823197841644287,
+          "timestamp": "2025-11-18T14:37:58.823197Z",
+          "speed": 2.2552133955796823,
+          "heading": 148.50521161556244
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "cbdf201d-14c6-4a83-aa84-86fd6f34d0cf",
+          "timestamp": "2025-11-18T14:37:58.823Z",
+          "latitude": 37.5744061096778,
+          "longitude": 126.987974322934,
+          "accuracy": 18.8231978416443,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:38:04.091476Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "4ab2a0c0-6cf4-4e1f-a1bb-dc92cda2355b",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57447730263504,
+          "longitude": 126.98806413974305,
+          "accuracy": 14.091476678848267,
+          "timestamp": "2025-11-18T14:38:04.091476Z",
+          "speed": 2.238947171731997,
+          "heading": 149.03203949928283
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "4ab2a0c0-6cf4-4e1f-a1bb-dc92cda2355b",
+          "timestamp": "2025-11-18T14:38:04.091Z",
+          "latitude": 37.574477302635,
+          "longitude": 126.988064139743,
+          "accuracy": 14.0914766788483,
+          "batteryLevel": 91
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-18T14:38:09.362960Z",
+      "success": true,
+      "status_code": 201,
+      "location_log_id": "21a0cd1f-bd26-4067-8a1f-c047b49d1be5",
+      "data": {
+        "deviceId": "RF7Y9B6RCFXAMB",
+        "location": {
+          "latitude": 37.57454853889749,
+          "longitude": 126.98815401118617,
+          "accuracy": 19.36296010017395,
+          "timestamp": "2025-11-18T14:38:09.362960Z",
+          "speed": 2.240308005243725,
+          "heading": 149.5591878414154
+        },
+        "batteryLevel": 91,
+        "signalStrength": -65,
+        "temperature": 25.0
+      },
+      "response": {
+        "success": true,
+        "locationLog": {
+          "id": "21a0cd1f-bd26-4067-8a1f-c047b49d1be5",
+          "timestamp": "2025-11-18T14:38:09.362Z",
+          "latitude": 37.5745485388975,
+          "longitude": 126.988154011186,
+          "accuracy": 19.362960100174,
+          "batteryLevel": 91
+        }
+      }
+    }
+  ]
+}

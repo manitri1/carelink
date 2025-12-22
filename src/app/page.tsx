@@ -1,168 +1,301 @@
 'use client';
 
+import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import Image from 'next/image';
+import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { CheckCircle, Github, Copy, Sparkles } from 'lucide-react';
-import React, { useEffect, useState } from 'react';
-import { useToast } from '@/hooks/use-toast';
-import axios from 'axios';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { MainLayout } from '@/components/layout/main-layout';
+import { useAuthStore } from '@/store/auth-store';
+import { Brain, MapPin, Users, Shield, ArrowRight } from 'lucide-react';
 
-const PACKAGE_NAME = '@easynext/cli';
-const CURRENT_VERSION = 'v0.1.38';
+const features = [
+  {
+    title: 'AI 기반 실시간 배회 패턴 예측',
+    description: '환자 이동 로그를 시계열 분석하여 비정상 이동을 감지하고 실종을 사전에 예방합니다.',
+    icon: Brain,
+    color: 'text-primary',
+  },
+  {
+    title: '저비용 장수명 위치 추적',
+    description: 'BLE/LoRa 기반 초저전력 스마트 태그로 배터리 교체 없이 6개월 이상 지속 추적이 가능합니다.',
+    icon: MapPin,
+    color: 'text-secondary-500',
+  },
+  {
+    title: '지역사회 협력 네트워크',
+    description: '인근 사용자들에게 익명으로 실시간 제보를 요청하여 실종자를 조기 발견할 수 있습니다.',
+    icon: Users,
+    color: 'text-accent-500',
+  },
+];
 
-function latestVersion(packageName: string) {
-  return axios
-    .get('https://registry.npmjs.org/' + packageName + '/latest')
-    .then((res) => res.data.version);
-}
+export default function HomePage() {
+  const router = useRouter();
+  const { isAuthenticated, isLoading } = useAuthStore();
 
-export default function Home() {
-  const { toast } = useToast();
-  const [latest, setLatest] = useState<string | null>(null);
-
+  // 미들웨어에서 로그인된 사용자를 /dashboard로 리다이렉트하므로
+  // 클라이언트 측에서는 쿠키와 스토어 상태를 모두 확인
   useEffect(() => {
-    const fetchLatestVersion = async () => {
-      try {
-        const version = await latestVersion(PACKAGE_NAME);
-        setLatest(`v${version}`);
-      } catch (error) {
-        console.error('Failed to fetch version info:', error);
-      }
-    };
-    fetchLatestVersion();
-  }, []);
+    if (isLoading) return; // 로딩 중이면 대기
 
-  const handleCopyCommand = () => {
-    navigator.clipboard.writeText(`npm install -g ${PACKAGE_NAME}@latest`);
-    toast({
-      description: 'Update command copied to clipboard',
-    });
+    // 클라이언트에서만 실행
+    if (typeof window === 'undefined') return;
+
+    // 쿠키 확인 (미들웨어가 확인하는 것과 동일)
+    const cookieToken = document.cookie
+      .split('; ')
+      .find(row => row.startsWith('auth-token='))
+      ?.split('=')[1];
+
+    // 쿠키에 토큰이 있고 클라이언트 스토어도 인증된 상태면 대시보드로 리다이렉트
+    // 미들웨어가 리다이렉트하지 못한 경우를 대비 (쿠키 동기화 타이밍 문제)
+    if (cookieToken && isAuthenticated) {
+      // 약간의 지연 후 리다이렉트 (미들웨어 리다이렉트와 충돌 방지)
+      const timer = setTimeout(() => {
+        router.replace('/dashboard');
+      }, 50);
+      return () => clearTimeout(timer);
+    }
+  }, [isAuthenticated, isLoading, router]);
+
+  // 로그인된 사용자는 대시보드로 리다이렉트되므로 여기서는 로그인 안 된 사용자만 표시
+  const handleGetStarted = () => {
+    if (isAuthenticated) {
+      router.replace('/dashboard');
+    } else {
+      router.push('/auth/register');
+    }
   };
 
-  const needsUpdate = latest && latest !== CURRENT_VERSION;
+  // 애니메이션 variants
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.2,
+        delayChildren: 0.1,
+      },
+    },
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 30 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.6,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    },
+  };
+
+  const cardVariants = {
+    hidden: { opacity: 0, y: 50 },
+    visible: (index: number) => ({
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.5,
+        delay: index * 0.1,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    }),
+    hover: {
+      y: -8,
+      transition: {
+        duration: 0.3,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    },
+  };
 
   return (
-    <div className="flex min-h-screen relative overflow-hidden">
-      {/* Main Content */}
-      <div className="min-h-screen flex bg-gray-100">
-        <div className="flex flex-col p-5 md:p-8 space-y-4">
-          <h1 className="text-3xl md:text-5xl font-semibold tracking-tighter !leading-tight text-left">
-            Easiest way to start
-            <br /> Next.js project
-            <br /> with Cursor
-          </h1>
-
-          <p className="text-lg text-muted-foreground">
-            Get Pro-created Next.js bootstrap just in seconds
-          </p>
-
-          <div className="flex items-center gap-2">
-            <Button
-              asChild
-              size="lg"
-              variant="secondary"
-              className="gap-2 w-fit rounded-full px-4 py-2 border border-black"
-            >
-              <a href="https://github.com/easynextjs/easynext" target="_blank">
-                <Github className="w-4 h-4" />
-                GitHub
-              </a>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="secondary"
-              className="gap-2 w-fit rounded-full px-4 py-2 bg-yellow-600 hover:bg-yellow-700 text-white"
-            >
-              <a href="https://easynext.org/premium" target="_blank">
-                <Sparkles className="w-4 h-4" />
-                Premium
-              </a>
-            </Button>
-          </div>
-          <Section />
-        </div>
-      </div>
-
-      <div className="min-h-screen ml-16 flex-1 flex flex-col items-center justify-center space-y-4">
-        <div className="flex flex-col items-center space-y-2">
-          <p className="text-muted-foreground">
-            Current Version: {CURRENT_VERSION}
-          </p>
-          <p className="text-muted-foreground">
-            Latest Version:{' '}
-            <span className="font-bold">{latest || 'Loading...'}</span>
-          </p>
-        </div>
-
-        {needsUpdate && (
-          <div className="flex flex-col items-center space-y-2">
-            <p className="text-yellow-600">New version available!</p>
-            <p className="text-sm text-muted-foreground">
-              Copy and run the command below to update:
-            </p>
-            <div className="relative group">
-              <pre className="bg-gray-100 p-4 rounded-lg">
-                npm install -g {PACKAGE_NAME}@latest
-              </pre>
-              <button
-                onClick={handleCopyCommand}
-                className="absolute top-2 right-2 p-2 opacity-0 group-hover:opacity-100 transition-opacity"
+    <MainLayout showSidebar={false}>
+      <div className="flex flex-col">
+        {/* Hero Section */}
+        <section className="relative w-full overflow-hidden">
+          <motion.div
+            className="relative h-[400px] md:h-[600px] lg:h-[800px]"
+            initial={{ scale: 1.1 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <Image
+              src="https://picsum.photos/1920/800"
+              alt="CareLink Hero"
+              fill
+              className="object-cover"
+              priority
+            />
+            <motion.div
+              className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/40"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.8 }}
+            />
+            <div className="container relative z-10 flex h-full items-center">
+              <motion.div
+                className="max-w-2xl space-y-6 text-white"
+                variants={containerVariants}
+                initial="hidden"
+                animate="visible"
               >
-                <Copy className="w-4 h-4" />
-              </button>
+                <motion.h1
+                  className="text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl"
+                  variants={itemVariants}
+                >
+                  AI 기반 치매 실종 예방·구조 플랫폼
+                </motion.h1>
+                <motion.p
+                  className="text-lg md:text-xl text-gray-200"
+                  variants={itemVariants}
+                >
+                  실시간 위치 기반 보호 시스템으로 안전을 지킵니다.
+                  AI 예측을 통한 조기 대응과 사회적 안전망을 통한 공동 대응을 제공합니다.
+                </motion.p>
+                <motion.div
+                  className="flex flex-col gap-4 sm:flex-row"
+                  variants={itemVariants}
+                >
+                  <motion.div
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                  >
+                    <Button 
+                      size="lg" 
+                      onClick={handleGetStarted}
+                      className="bg-primary-500 hover:bg-primary-700"
+                    >
+                      {isAuthenticated ? '대시보드로 이동' : '시작하기'}
+                      <ArrowRight className="ml-2 h-4 w-4" />
+                    </Button>
+                  </motion.div>
+                  {!isAuthenticated && (
+                    <motion.div
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                    >
+                      <Button size="lg" variant="outline" asChild className="bg-white/10 text-white hover:bg-white/20">
+                        <Link href="/auth/login">로그인</Link>
+                      </Button>
+                    </motion.div>
+                  )}
+                </motion.div>
+              </motion.div>
             </div>
+          </motion.div>
+        </section>
+
+        {/* Features Section */}
+        <section className="container py-16 md:py-24">
+          <motion.div
+            className="mb-12 text-center"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-100px' }}
+            transition={{ duration: 0.6 }}
+          >
+            <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
+              주요 기능
+            </h2>
+            <p className="mt-4 text-lg text-muted-foreground">
+              치매 환자 실종 예방을 위한 핵심 기능을 제공합니다
+            </p>
+          </motion.div>
+
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {features.map((feature, index) => {
+              const Icon = feature.icon;
+              return (
+                <motion.div
+                  key={index}
+                  custom={index}
+                  variants={cardVariants}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true, margin: '-50px' }}
+                  whileHover="hover"
+                >
+                  <Card className="h-full transition-shadow hover:shadow-xl cursor-pointer">
+                    <CardHeader>
+                      <motion.div
+                        className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10"
+                        whileHover={{ rotate: 360, scale: 1.1 }}
+                        transition={{ duration: 0.5 }}
+                      >
+                        <Icon className={`h-6 w-6 ${feature.color}`} />
+                      </motion.div>
+                      <CardTitle>{feature.title}</CardTitle>
+                      <CardDescription>{feature.description}</CardDescription>
+                    </CardHeader>
+                  </Card>
+                </motion.div>
+              );
+            })}
           </div>
-        )}
+        </section>
+
+        {/* CTA Section */}
+        <section className="bg-primary/5 py-16 md:py-24">
+          <div className="container">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: '-100px' }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            >
+              <Card className="border-primary/20 bg-primary/5">
+                <CardHeader className="text-center">
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.2 }}
+                  >
+                    <CardTitle className="text-3xl md:text-4xl">
+                      지금 바로 시작하세요
+                    </CardTitle>
+                  </motion.div>
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.3 }}
+                  >
+                    <CardDescription className="text-lg">
+                      무료로 계정을 생성하고 치매 환자 보호 서비스를 시작할 수 있습니다.
+                    </CardDescription>
+                  </motion.div>
+                </CardHeader>
+                <CardContent className="flex justify-center">
+                  <motion.div
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.4 }}
+                  >
+                    <Button 
+                      size="lg" 
+                      onClick={handleGetStarted}
+                      className="bg-primary-500 hover:bg-primary-700"
+                    >
+                      {isAuthenticated ? '대시보드로 이동' : '무료로 시작하기'}
+                      <ArrowRight className="ml-2 h-4 w-4" />
+                    </Button>
+                  </motion.div>
+                </CardContent>
+              </Card>
+            </motion.div>
+          </div>
+        </section>
       </div>
-    </div>
-  );
-}
-
-function Section() {
-  const items = [
-    { href: 'https://nextjs.org/', label: 'Next.js' },
-    { href: 'https://ui.shadcn.com/', label: 'shadcn/ui' },
-    { href: 'https://tailwindcss.com/', label: 'Tailwind CSS' },
-    { href: 'https://www.framer.com/motion/', label: 'framer-motion' },
-    { href: 'https://zod.dev/', label: 'zod' },
-    { href: 'https://date-fns.org/', label: 'date-fns' },
-    { href: 'https://ts-pattern.dev/', label: 'ts-pattern' },
-    { href: 'https://es-toolkit.dev/', label: 'es-toolkit' },
-    { href: 'https://zustand.docs.pmnd.rs/', label: 'zustand' },
-    { href: 'https://supabase.com/', label: 'supabase' },
-    { href: 'https://react-hook-form.com/', label: 'react-hook-form' },
-  ];
-
-  return (
-    <div className="flex flex-col py-5 md:py-8 space-y-2 opacity-75">
-      <p className="font-semibold">What&apos;s Included</p>
-
-      <div className="flex flex-col space-y-1 text-muted-foreground">
-        {items.map((item) => (
-          <SectionItem key={item.href} href={item.href}>
-            {item.label}
-          </SectionItem>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function SectionItem({
-  children,
-  href,
-}: {
-  children: React.ReactNode;
-  href: string;
-}) {
-  return (
-    <a
-      href={href}
-      className="flex items-center gap-2 underline"
-      target="_blank"
-    >
-      <CheckCircle className="w-4 h-4" />
-      <p>{children}</p>
-    </a>
+    </MainLayout>
   );
 }

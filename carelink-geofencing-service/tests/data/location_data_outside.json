@@ -1,0 +1,162 @@
+[
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5675,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (약 150m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.568,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (약 200m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.57,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (약 500m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5673,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 경계 근처 외부 (약 110m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.9795,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (동쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.9765,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (서쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.565,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (남쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.569,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Circle 외부 (북쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.568,
+    "longitude": 126.9785,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Polygon 외부 (북동쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.565,
+    "longitude": 126.9785,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Polygon 외부 (남동쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.565,
+    "longitude": 126.9765,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Polygon 외부 (남서쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.568,
+    "longitude": 126.9765,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Polygon 외부 (북서쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.569,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Polygon 외부 (북쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.564,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "Polygon 외부 (남쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.56,
+    "longitude": 126.9826,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "명동 Circle 외부"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.495,
+    "longitude": 127.0276,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "강남역 Circle 외부"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.55,
+    "longitude": 126.923,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "홍대입구역 Circle 외부"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.53,
+    "longitude": 126.9942,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "이태원 Circle 외부"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5,
+    "longitude": 127.1,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "잠실 Circle 외부"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.575,
+    "longitude": 126.9786,
+    "accuracy": 10,
+    "expectedExited": true,
+    "description": "종로 Circle 외부"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5666,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 내부 (약 50m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5667,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 내부 (약 80m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5674,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 경계 근처 (약 90m)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.9781,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 내부 (동쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.9779,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 내부 (서쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5663,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 내부 (남쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5667,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Circle 내부 (북쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Polygon 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.566,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Polygon 내부 (중앙)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.567,
+    "longitude": 126.978,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Polygon 내부 (북쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.9775,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Polygon 내부 (서쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5665,
+    "longitude": 126.9785,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Polygon 내부 (동쪽)"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5636,
+    "longitude": 126.9826,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "명동 Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.498,
+    "longitude": 127.0276,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "강남역 Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5569,
+    "longitude": 126.923,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "홍대입구역 Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5347,
+    "longitude": 126.9942,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "이태원 Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5133,
+    "longitude": 127.1,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "잠실 Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.57,
+    "longitude": 126.9786,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "종로 Circle 중심"
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "latitude": 37.5668,
+    "longitude": 126.9782,
+    "accuracy": 10,
+    "expectedExited": false,
+    "description": "Polygon 내부 (북동쪽)"
+  }
+]

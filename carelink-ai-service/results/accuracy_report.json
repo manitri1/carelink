@@ -1,0 +1,6 @@
+{
+  "isolation_forest": {
+    "average_anomaly_score": 0.4874470990099049,
+    "predictions_count": 60
+  }
+}

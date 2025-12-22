@@ -1,0 +1,363 @@
+[
+  {
+    "patientId": "patient-edge-001",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z"
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-002",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-003",
+    "location": {
+      "latitude": 90.0,
+      "longitude": 180.0,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-004",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "speed": 50.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-005",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "accuracy": 10.0
+    },
+    "includeHistory": true,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-006",
+    "location": {
+      "latitude": -90.0,
+      "longitude": -180.0,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-007",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "accuracy": 1000.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-008",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "accuracy": 0.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-009",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "batteryLevel": 100.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-010",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:02:39.778493Z",
+      "batteryLevel": 0.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-011",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:03:34.778493Z",
+      "accuracy": 10.0,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-012",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:03:39.778493Z",
+      "speed": 1.5,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-013",
+    "location": {
+      "latitude": -90.0,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:03:44.778493Z",
+      "speed": 1.5,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-014",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:03:49.778493Z",
+      "speed": 50.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-015",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:03:54.778493Z",
+      "speed": 0.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-016",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": -180.0,
+      "timestamp": "2025-11-17T03:03:59.778493Z",
+      "speed": 1.5,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-017",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:04.778493Z",
+      "speed": 1.5,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-018",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:09.778493Z",
+      "speed": 0.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-019",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:14.778493Z",
+      "speed": 0.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-020",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:19.778493Z",
+      "speed": 1.5,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-021",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:24.778493Z",
+      "accuracy": 10.0,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-022",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:29.778493Z",
+      "speed": 1.5,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-023",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:34.778493Z",
+      "speed": 50.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-024",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:39.778493Z",
+      "accuracy": 10.0,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-025",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:44.778493Z",
+      "accuracy": 10.0,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-026",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:49.778493Z",
+      "speed": 0.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-027",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:54.778493Z",
+      "speed": 0.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-028",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:04:59.778493Z",
+      "accuracy": 10.0,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-029",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:05:04.778493Z",
+      "speed": 50.0,
+      "heading": 45.0,
+      "accuracy": 10.0
+    },
+    "includeHistory": false,
+    "history": []
+  },
+  {
+    "patientId": "patient-edge-030",
+    "location": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "timestamp": "2025-11-17T03:05:09.778493Z",
+      "accuracy": 10.0,
+      "heading": 45.0
+    },
+    "includeHistory": false,
+    "history": []
+  }
+]

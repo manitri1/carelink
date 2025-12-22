@@ -1,0 +1,16 @@
+{
+  "lstm": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "confusion_matrix": {
+      "tp": 40,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0
+    }
+  }
+}

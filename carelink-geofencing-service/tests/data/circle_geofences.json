@@ -1,0 +1,162 @@
+[
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "집 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.5665
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 10,
+    "radius": 100
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "명동 지역 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.9826,
+        37.5636
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 20,
+    "radius": 500
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "강남역 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        127.0276,
+        37.498
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 5,
+    "radius": 50
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "홍대입구역 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.923,
+        37.5569
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 15,
+    "radius": 200
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "이태원 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.9942,
+        37.5347
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 5,
+    "radius": 30
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "잠실 지역 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        127.1,
+        37.5133
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 30,
+    "radius": 1000
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "종로 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.9786,
+        37.57
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 12,
+    "radius": 150
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "신촌 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.9369,
+        37.5551
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 8,
+    "radius": 75
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "여의도 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.9244,
+        37.5219
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 25,
+    "radius": 300
+  },
+  {
+    "patientId": "550e8400-e29b-41d4-a716-446655440000",
+    "userId": "660e8400-e29b-41d4-a716-446655440001",
+    "name": "압구정 (Circle)",
+    "type": "circle",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        127.0286,
+        37.5275
+      ]
+    },
+    "isActive": true,
+    "bufferDistance": 10,
+    "radius": 120
+  }
+]

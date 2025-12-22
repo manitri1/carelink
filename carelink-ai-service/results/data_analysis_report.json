@@ -1,0 +1,401 @@
+{
+  "train": {
+    "dataset_name": "train",
+    "total_sequences": 480,
+    "total_sequences_analyzed": 480,
+    "label_distribution": {
+      "anomaly": 320,
+      "normal": 160
+    },
+    "pattern_type_distribution": {
+      "anomaly": 164,
+      "normal": 160,
+      "wandering": 156
+    },
+    "sequence_length": {
+      "mean": 60.0,
+      "std": 0.0,
+      "min": 60,
+      "max": 60,
+      "median": 60.0
+    },
+    "distance": {
+      "mean": 24541.307782969347,
+      "std": 25155.316241306606,
+      "min": 4145.750498099952,
+      "max": 63431.03706281038,
+      "median": 8359.039761053602
+    },
+    "speed": {
+      "mean": 2.4044288194444445,
+      "std": 0.9320024204438109,
+      "min": 0.1,
+      "max": 10.0,
+      "median": 1.9861666666666666
+    },
+    "accuracy": {
+      "mean": 18.22283713484749,
+      "std": 6.015929700509209,
+      "min": 5.002251728741905,
+      "max": 49.99882618418702,
+      "median": 14.01311733779767
+    },
+    "battery": {
+      "mean": 80.76847222222223,
+      "min": 50.0,
+      "max": 100.0,
+      "median": 82.475
+    },
+    "duration": {
+      "mean_seconds": 295.0,
+      "std_seconds": 0.0,
+      "min_seconds": 295.0,
+      "max_seconds": 295.0,
+      "mean_minutes": 4.916666666666667
+    },
+    "location_range": {
+      "latitude": {
+        "mean": 37.56613588809027,
+        "min": 37.089286,
+        "max": 38.096445
+      },
+      "longitude": {
+        "mean": 126.98082278444444,
+        "min": 126.553249,
+        "max": 127.470239
+      }
+    },
+    "unique_patients": 480
+  },
+  "val": {
+    "dataset_name": "val",
+    "total_sequences": 60,
+    "total_sequences_analyzed": 60,
+    "label_distribution": {
+      "anomaly": 40,
+      "normal": 20
+    },
+    "pattern_type_distribution": {
+      "wandering": 24,
+      "normal": 20,
+      "anomaly": 16
+    },
+    "sequence_length": {
+      "mean": 60.0,
+      "std": 0.0,
+      "min": 60,
+      "max": 60,
+      "median": 60.0
+    },
+    "distance": {
+      "mean": 20396.049503820534,
+      "std": 23702.34330129746,
+      "min": 4241.3683898692125,
+      "max": 61967.431617160946,
+      "median": 8146.041482740903
+    },
+    "speed": {
+      "mean": 2.2308583333333334,
+      "std": 0.8335018379720247,
+      "min": 0.1,
+      "max": 9.96,
+      "median": 1.9835833333333333
+    },
+    "accuracy": {
+      "mean": 17.045359498829853,
+      "std": 5.425318372569197,
+      "min": 5.010919622745661,
+      "max": 49.962306069174225,
+      "median": 13.73638177643342
+    },
+    "battery": {
+      "mean": 81.68444444444444,
+      "min": 50.0,
+      "max": 100.0,
+      "median": 82.54166666666666
+    },
+    "duration": {
+      "mean_seconds": 295.0,
+      "std_seconds": 0.0,
+      "min_seconds": 295.0,
+      "max_seconds": 295.0,
+      "mean_minutes": 4.916666666666667
+    },
+    "location_range": {
+      "latitude": {
+        "mean": 37.562504062500004,
+        "min": 37.148792,
+        "max": 37.837452
+      },
+      "longitude": {
+        "mean": 126.9698712072222,
+        "min": 126.605749,
+        "max": 127.293353
+      }
+    },
+    "unique_patients": 60
+  },
+  "test": {
+    "dataset_name": "test",
+    "total_sequences": 60,
+    "total_sequences_analyzed": 60,
+    "label_distribution": {
+      "anomaly": 40,
+      "normal": 20
+    },
+    "pattern_type_distribution": {
+      "normal": 20,
+      "wandering": 20,
+      "anomaly": 20
+    },
+    "sequence_length": {
+      "mean": 60.0,
+      "std": 0.0,
+      "min": 60,
+      "max": 60,
+      "median": 60.0
+    },
+    "distance": {
+      "mean": 24246.130127788598,
+      "std": 25374.842838650366,
+      "min": 4401.440325360017,
+      "max": 62104.64786078087,
+      "median": 8272.146311627304
+    },
+    "speed": {
+      "mean": 2.3823611111111105,
+      "std": 0.9186752540395926,
+      "min": 0.1,
+      "max": 9.95,
+      "median": 1.9901666666666666
+    },
+    "accuracy": {
+      "mean": 18.20890650284282,
+      "std": 5.95395885223092,
+      "min": 5.0006571895698935,
+      "max": 49.959931431116104,
+      "median": 14.078623842895166
+    },
+    "battery": {
+      "mean": 80.97416666666666,
+      "min": 50.0,
+      "max": 100.0,
+      "median": 82.55833333333334
+    },
+    "duration": {
+      "mean_seconds": 295.0,
+      "std_seconds": 0.0,
+      "min_seconds": 295.0,
+      "max_seconds": 295.0,
+      "mean_minutes": 4.916666666666667
+    },
+    "location_range": {
+      "latitude": {
+        "mean": 37.55733961555555,
+        "min": 37.108081,
+        "max": 37.976234
+      },
+      "longitude": {
+        "mean": 126.97856818805556,
+        "min": 126.620452,
+        "max": 127.364784
+      }
+    },
+    "unique_patients": 60
+  },
+  "normal": {
+    "dataset_name": "normal",
+    "total_sequences": 200,
+    "total_sequences_analyzed": 200,
+    "label_distribution": {
+      "normal": 200
+    },
+    "pattern_type_distribution": {
+      "normal": 200
+    },
+    "sequence_length": {
+      "mean": 60.0,
+      "std": 0.0,
+      "min": 60,
+      "max": 60,
+      "median": 60.0
+    },
+    "distance": {
+      "mean": 8332.130936135387,
+      "std": 315.8510125724133,
+      "min": 7557.555701060654,
+      "max": 9218.108862790397,
+      "median": 8335.147901703149
+    },
+    "speed": {
+      "mean": 1.9853725000000002,
+      "std": 0.10344090358143429,
+      "min": 0.5,
+      "max": 2.0,
+      "median": 1.98625
+    },
+    "accuracy": {
+      "mean": 9.97665861813469,
+      "std": 2.874874304596984,
+      "min": 5.0006571895698935,
+      "max": 14.999382357416081,
+      "median": 9.974588891149754
+    },
+    "battery": {
+      "mean": 90.00133333333335,
+      "min": 80.0,
+      "max": 100.0,
+      "median": 90.05833333333334
+    },
+    "duration": {
+      "mean_seconds": 295.0,
+      "std_seconds": 0.0,
+      "min_seconds": 295.0,
+      "max_seconds": 295.0,
+      "mean_minutes": 4.916666666666667
+    },
+    "location_range": {
+      "latitude": {
+        "mean": 37.5662234585,
+        "min": 37.550553,
+        "max": 37.582189
+      },
+      "longitude": {
+        "mean": 126.97782277124999,
+        "min": 126.962338,
+        "max": 126.993572
+      }
+    },
+    "unique_patients": 200
+  },
+  "anomaly": {
+    "dataset_name": "anomaly",
+    "total_sequences": 200,
+    "total_sequences_analyzed": 200,
+    "label_distribution": {
+      "anomaly": 200
+    },
+    "pattern_type_distribution": {
+      "anomaly": 200
+    },
+    "sequence_length": {
+      "mean": 60.0,
+      "std": 0.0,
+      "min": 60,
+      "max": 60,
+      "median": 60.0
+    },
+    "distance": {
+      "mean": 59368.718745315375,
+      "std": 1600.069070122712,
+      "min": 55452.09292502747,
+      "max": 63431.03706281038,
+      "median": 59226.00980942337
+    },
+    "speed": {
+      "mean": 3.5715875000000006,
+      "std": 1.85491149098397,
+      "min": 0.1,
+      "max": 10.0,
+      "median": 3.5670833333333327
+    },
+    "accuracy": {
+      "mean": 30.329977955730655,
+      "std": 11.53405299201297,
+      "min": 10.00040618363526,
+      "max": 49.99882618418702,
+      "median": 30.30220666285613
+    },
+    "battery": {
+      "mean": 70.107,
+      "min": 50.0,
+      "max": 90.0,
+      "median": 69.94166666666666
+    },
+    "duration": {
+      "mean_seconds": 295.0,
+      "std_seconds": 0.0,
+      "min_seconds": 295.0,
+      "max_seconds": 295.0,
+      "mean_minutes": 4.916666666666667
+    },
+    "location_range": {
+      "latitude": {
+        "mean": 37.56207904683333,
+        "min": 37.089286,
+        "max": 38.096445
+      },
+      "longitude": {
+        "mean": 126.98241754874999,
+        "min": 126.553249,
+        "max": 127.470239
+      }
+    },
+    "unique_patients": 200
+  },
+  "wandering": {
+    "dataset_name": "wandering",
+    "total_sequences": 200,
+    "total_sequences_analyzed": 200,
+    "label_distribution": {
+      "anomaly": 200
+    },
+    "pattern_type_distribution": {
+      "wandering": 200
+    },
+    "sequence_length": {
+      "mean": 60.0,
+      "std": 0.0,
+      "min": 60,
+      "max": 60,
+      "median": 60.0
+    },
+    "distance": {
+      "mean": 4590.942887158419,
+      "std": 200.4323378332145,
+      "min": 4145.750498099952,
+      "max": 5099.65791311422,
+      "median": 4578.775168574848
+    },
+    "speed": {
+      "mean": 1.5976350000000001,
+      "std": 0.8041065421032275,
+      "min": 0.2,
+      "max": 3.0,
+      "median": 1.592833333333333
+    },
+    "accuracy": {
+      "mean": 14.00445235027043,
+      "std": 3.4430871520521826,
+      "min": 8.003264017897502,
+      "max": 19.999983141379637,
+      "median": 14.01311733779767
+    },
+    "battery": {
+      "mean": 82.53358333333334,
+      "min": 70.0,
+      "max": 95.0,
+      "median": 82.50833333333333
+    },
+    "duration": {
+      "mean_seconds": 295.0,
+      "std_seconds": 0.0,
+      "min_seconds": 295.0,
+      "max_seconds": 295.0,
+      "mean_minutes": 4.916666666666667
+    },
+    "location_range": {
+      "latitude": {
+        "mean": 37.5663767295,
+        "min": 37.551131,
+        "max": 37.582277
+      },
+      "longitude": {
+        "mean": 126.97826618125,
+        "min": 126.962863,
+        "max": 126.994522
+      }
+    },
+    "unique_patients": 200
+  }
+}

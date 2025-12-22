@@ -22,10 +22,32 @@ const config = {
         primary: {
           DEFAULT: 'hsl(var(--primary))',
           foreground: 'hsl(var(--primary-foreground))',
+          500: '#2563EB',
+          700: '#1E3A8A',
         },
         secondary: {
           DEFAULT: 'hsl(var(--secondary))',
           foreground: 'hsl(var(--secondary-foreground))',
+          500: '#10B981',
+        },
+        accent: {
+          DEFAULT: 'hsl(var(--accent))',
+          foreground: 'hsl(var(--accent-foreground))',
+          500: '#F59E0B',
+        },
+        danger: {
+          500: '#EF4444',
+        },
+        neutral: {
+          100: '#F3F4F6',
+          700: '#374151',
+          900: '#111827',
+        },
+        success: {
+          500: '#22C55E',
+        },
+        info: {
+          500: '#3B82F6',
         },
         destructive: {
           DEFAULT: 'hsl(var(--destructive))',
@@ -34,10 +56,6 @@ const config = {
         muted: {
           DEFAULT: 'hsl(var(--muted))',
           foreground: 'hsl(var(--muted-foreground))',
-        },
-        accent: {
-          DEFAULT: 'hsl(var(--accent))',
-          foreground: 'hsl(var(--accent-foreground))',
         },
         popover: {
           DEFAULT: 'hsl(var(--popover))',
