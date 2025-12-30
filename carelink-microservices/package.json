@@ -1,0 +1,25 @@
+{
+  "name": "carelink-microservices",
+  "version": "1.0.0",
+  "description": "CareLink Microservices Monorepo",
+  "private": true,
+  "workspaces": [
+    "services/geofencing-service",
+    "services/emergency-service"
+  ],
+  "scripts": {
+    "start:all": "powershell -ExecutionPolicy Bypass -File scripts/start-local.ps1",
+    "stop:all": "powershell -ExecutionPolicy Bypass -File scripts/stop-local.ps1",
+    "health:check": "powershell -ExecutionPolicy Bypass -File scripts/health-check-local.ps1"
+  },
+  "keywords": [
+    "carelink",
+    "microservices",
+    "ai",
+    "geofencing",
+    "emergency"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
+
